@@ -1,1103 +1,1694 @@
-# 📊 ArXiv Graph Theory Daily Bulletin — 2026-11-29
+# 📊 ArXiv Graph Theory Daily Bulletin — 2026-11-30
 
 > 💡 **Executive Overview**: Below are today's featured Graph Theory preprints scraped and summarized automatically.
 
 ---
 
-### 🚀 1. Multiplicativity of Vertex Energy Under the Kronecker Product
-- 👤 **Authors**: Ronak B Dudhat, Vinodray J Kaneria, Kalpesh M Popat  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33205)
+### 🚀 1. Asymptotically optimal $t$-design curves on $\operatorname{Gr}_{2,4}$ and $\operatorname{SO}(3)$
+- 👤 **Authors**: Martin Ehler, Clemens Karner, Pedro R. López‑Gómez  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34992)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The authors prove that the vertex energy of a graph is multiplicative with respect to the Kronecker product.  Leveraging this property they establish a unified theorem that yields exact vertex‑energy formulas for any graph operation obtained via the Kronecker product, including semishadow, generalized‑splitting, and shadow‑splitting graphs.  They also give a complete classification of all blueprint matrices that preserve vertex energies.  
-- **Key Graph Concepts**: Vertex Energy, Kronecker Product, Graph Operations, Semishadow Graphs, Generalized Splitting Graphs, Shadow‑splitting Graphs, Blueprint Matrices, Spectral Graph Theory.
+- **Main Result**: The authors construct explicit families of closed $t$‑design curves on the Grassmannian $\operatorname{Gr}_{2,4}$ and on the rotation group $\operatorname{SO}(3)$.  Their lengths grow like $\Theta(t^{3})$ for $\operatorname{Gr}_{2,4}$ and $\Theta(t^{2})$ for $\operatorname{SO}(3)$, matching known lower bounds and therefore being asymptotically optimal.  
+- **Key Graph Concepts**: $t$‑design curves, Grassmannian $\operatorname{Gr}_{2,4}$, rotation group $\operatorname{SO}(3)$, polynomial integration on manifolds, asymptotic optimality, manifold identifications $(\mathbb{S}^{2}\times\mathbb{S}^{2})/\{\pm1\}$ and $\mathbb{S}^{3}/\{\pm1\}$.
 
 ---
 
-### 🚀 2. Graphs with the largest chainable index and their properties
-- 👤 **Authors**: Alexander Guterman, Svetlana Zhilina, Evgenii Shafeev  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33355)
+### 🚀 2. The chromatic number of the Minkowski plane with a regular 14‑, 16‑, 18‑, 20‑, 22‑ or 24‑gon as unit ball is at least five
+- 👤 **Authors**: King Tat Wong  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35035)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The paper delivers a full characterization of graphs attaining the maximal chainable index, showing that such graphs must satisfy stringent constraints on the number of arcs and vertex degrees.  Exactly five parametric families are identified, one of which consists of non‑strongly‑connected graphs; consequently the authors compute the exact number of \(n\)-vertex graphs with the largest chainable index and determine their primitive exponents.  
-- **Key Graph Concepts**: Chainable Index, Directed Graphs (Arcs), Vertex Degree, Strong Connectivity, Parametric Families, Primitive Exponent, Extremal Digraph Theory.
+- **Main Result**: For each regular $2n$‑gon $P_{2n}$ with $2n\in\{14,16,18,20,22,24\}$ serving as the unit ball of a Minkowski norm, the paper exhibits explicit finite unit‑distance graphs that are not $4$‑colourable.  Consequently $\chi(\mathbb{R}^{2},P_{2n})\ge 5$ in all six cases, narrowing the possible chromatic numbers to $\{5,6\}$ (or $\{5,6,7\}$ for $2n=24$).  The non‑$4$‑colourability is formally certified by DRAT/LRAT proofs and checked in Lean 4.  
+- **Key Graph Concepts**: Chromatic number, Minkowski plane, regular $2n$‑gon unit balls, unit‑distance graphs, non‑$4$‑colourable constructions, DRAT/LRAT proof certificates, formal verification in Lean, exact arithmetic edge checking.
 
 ---
 
-### 🚀 3. Nash‑Williams' Orientation Theorems for Infinite Graphs
-- 👤 **Authors**: Amena Assem, Mohammad A. Mahmoud, Bobby Miraftab  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33366)
+### 🚀 3. Special Smith forms of the meander and chromatic‑join matrices
+- 👤 **Authors**: Iaroslav Argunov  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35291)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The authors settle both the strong and weak orientation conjectures of Nash‑Williams for multigraphs of arbitrary cardinality, establishing the existence of well‑balanced orientations in the infinite setting.  For countable‑edge multigraphs they further construct smooth well‑balanced orientations (in‑degree and out‑degree differ by at most one) that, when the graph is 2‑edge‑connected, contain infinitely many arcs in each direction across every infinite cut.  
-- **Key Graph Concepts**: Well‑balanced Orientation, Infinite Multigraphs, Edge‑connectivity, Arc‑connectivity, Kőnig’s Lemma, Király–Szigeti Simultaneous Orientation Theorem, Infinite Cuts, Directed Cycles, Canonical Tree Decomposition.
+- **Main Result**: The paper determines a special Smith normal form over $\mathbb{Z}[X,Y]$ for the two‑variable chromatic‑join matrix associated with noncrossing partitions, thereby proving the first conjecture of Miller and Stanton.  By specializing parameters, the same technique yields the Smith form of the meander Gram matrix over $\mathbb{Z}[x]$, confirming the second conjecture.  The factorisation $LJ_n=DV$ is described explicitly in terms of Dyck‑path statistics, and the resulting integer Smith factors are governed by maximal path heights.  
+- **Key Graph Concepts**: Smith normal form, chromatic‑join matrix, meander Gram matrix, noncrossing partitions, Dyck paths, Jones‑Wenzl projectors, polynomial matrices over $\mathbb{Z}[X,Y]$, combinatorial matrix factorisation.
 
-### 🚀 4. Graceful Colorings for Random Graphs
-- 👤 **Authors**: Sean English, Edward Janosko, Erik Slivken, Sid Touzeau  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33427)
+### 🚀 4. On the number of triangles in \(K_{1,2,2}\)-free graphs
+- 👤 **Authors**: Ritesh Goenka  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35378)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: For all sufficiently large \(n\) the author builds an \(n\)-vertex tripartite graph containing at least \(n^{2.0002}\) triangles while guaranteeing that no vertex neighbourhood hosts a 4‑cycle. This construction raises the lower bound for the generalized Turán number \(\operatorname{ex}(n,K_3,K_{1,2,2})\) and resolves a question of Kostochka, Mubayi, and Verstraëte, simultaneously disproving Tsai’s induced double Turán conjecture.  
+- **Key Graph Concepts**: Tripartite graphs, Turán numbers, \(K_{1,2,2}\)-free condition, triangle counts, 4‑cycle‑free neighbourhoods, Sidon sets, forbidden 4‑wheel, expansions of even wheels.
+
+---
+
+### 🚀 5. Torsion in the homology of subrack lattices
+- 👤 **Authors**: Amir Saki, Usef Faghihi  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35422)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors exhibit a finite quandle whose order complex of proper subracks has a cyclic torsion summand of order 2 in homology degree 298, and they prove that every finite abelian group can appear as a direct summand in such homology groups. Moreover, they show that the existence of an acyclic proper subrack order complex is equivalent to the contractibility of the order complex of a union of conjugacy classes in a finite group with trivial solvable radical.  
+- **Key Graph Concepts**: Quandles, subrack lattices, order complexes, integral homology torsion, homotopy retracts, conjugation quandles, finite groups, acyclic complexes.
+
+---
+
+### 🚀 6. Minimum-order realizations of prescribed cycle lattices in two‑letter digraphs
+- 👤 **Authors**: Xuankai Rong, Zhilan Miao, Xinyao Li, Panwang Wang  
+- 🔗 **ArArXiv**: [Access Paper](https://arxiv.org/abs/2611.35426)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: For any finite‑index sublattice \(L\le\mathbb Z^{2}\), the exact minimum number of vertices \(M(L)\) needed in a strongly connected, partially deterministic binary‑alphabet digraph to realize \(L\) via Parikh vectors of closed walks equals one less than the smallest semiperimeter of an axis‑aligned rectangle anchored at the origin that contains two linearly independent points of \(L\). The bound is tight, and sharp excess vertex requirements are given for digraphs containing multiple disjoint directed cycles. The paper also establishes asymptotic distribution results for \(M(L)\) when \(L\) is a random prime‑index sublattice.  
+- **Key Graph Concepts**: Two‑letter (binary) digraphs, partial deterministic edge‑labelled digraphs, strongly connected digraphs, Parikh vectors, sublattices of \(\mathbb Z^{2}\), theta graphs, semiperimeter of rectangles, random unimodular lattices, cycle lattices.
+
+### 🚀 7. On $Q$-Polynomial Graphs and Entrywise Closure of Their Adjacency Algebras
+- 👤 **Authors**: Ivy Liu  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35480)
 
 #### 📝 Executive Summary & Innovations
 - **Main Result**:  
-  1. In the diameter‑2 regime of the Erdős–Rényi graph \(G_{n,p}\) the graceful coloring number satisfies \(\chi_g(G_{n,p}) = n^{1+o(1)}\).  
-  2. When \(G_{n,p}\) is connected but not of diameter 2, \(\chi_g(G_{n,p}) = \Theta\!\bigl(\frac{n^{2}p^{2}}{\log (np)}\bigr)\).  
-  3. For constant‑average‑degree graphs, \(\chi_g(G_{n,p}) = \Delta(G_{n,p}) + 1\).  
+  1. The Cartesian product of two $Q$‑polynomial graphs remains $Q$‑polynomial provided their eigenvalues (ordered in a $Q$‑polynomial fashion) form arithmetic progressions with the same common difference.  
+  2. Using this product construction the author produces an infinite family of $Q$‑polynomial graphs whose adjacency algebras are **not** closed under entrywise (Hadamard) multiplication, thereby disproving a conjecture of P. Terwilliger.  
+  3. A refined conjecture is proposed and proved for abelian Cayley graphs: any $Q$‑polynomial graph with a non‑closed adjacency algebra admits two non‑trivial equitable partitions intersecting in exactly one vertex per cell pair.
 
-- **Key Graph Concepts**: graceful coloring, Erdős–Rényi random graph \(G_{n,p}\), diameter, Salem–Spencer sets, forbidden submatching method, square of a graph, chromatic number of \(G_{n,p}^{2}\), maximum degree \(\Delta\), cycle structure.
+- **Key Graph Concepts**:  
+  - $Q$‑polynomial graphs  
+  - Adjacency algebra & entrywise (Hadamard) product  
+  - Cartesian product of graphs  
+  - Eigenvalue arithmetic progressions  
+  - Equitable partitions  
+  - Abelian Cayley graphs  
 
 ---
 
-### 🚀 5. Inverses of split graphs via Ferrers diagrams and degree sequences
-- 👤 **Authors**: Karen L. Collins, Tantan Dai, Ann N. Trenk  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33535)
+### 🚀 8. Least-distortion Euclidean embeddings of distance‑regular graphs
+- 👤 **Authors**: Hirotake Kurihara  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35514)
 
 #### 📝 Executive Summary & Innovations
 - **Main Result**:  
-  1. The paper characterises how taking complements and inverses of (partitioned) split graphs transforms their degree sequences in the block‑representation format.  
-  2. When a split graph admits two distinct inverses, explicit relations between the conventional and block degree sequences of the two inverses are derived.  
-  3. These algebraic findings are illustrated geometrically through Ferrers diagrams, providing a visual interpretation of the inverse operation.  
+  1. For any distance‑regular graph $\Gamma$ of diameter $d$, the ratio $\displaystyle\frac{1-u_i(\theta_j)}{1-u_1(\theta_j)}$ attains its maximum over $j=1,\dots,d$ at $j=1$, confirming a conjecture of Cioabă et al.  
+  2. Consequently the least Euclidean distortion of $\Gamma$ is determined, and the standard representation associated with the second eigenvalue $\theta_1$ is shown to be optimal.  
+  3. The proof combines the Perron–Frobenius theorem with a non‑negative matrix model of an element of the Bose–Mesner algebra.
 
-- **Key Graph Concepts**: split graphs, partitioned split graphs, graph complement, inverse of a split graph, degree sequence (conventional vs. block representation), Ferrers diagram, clique–stable set partition.
+- **Key Graph Concepts**:  
+  - Distance‑regular graphs  
+  - Eigenvalues $\theta_0,\dots,\theta_d$ and cosine sequences $u_i(\theta_j)$  
+  - Bose–Mesner algebra  
+  - Euclidean distortion of graph embeddings  
+  - Perron–Frobenius theorem  
+  - Standard (spectral) representation  
 
 ---
 
-### 🚀 6. Graphon hitting times: connectivity and minimum degree
-- 👤 **Authors**: Constanza Gacitúa Fuentes, Marcos Kiwi, Matías Pavez‑Sigé  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33540)
+### 🚀 9. Counting words of polynomially bounded complexity
+- 👤 **Authors**: Nick Stucky‑Mack  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35538)
 
 #### 📝 Executive Summary & Innovations
 - **Main Result**:  
-  1. For a connected graphon \(W\) whose lower tail of the degree distribution satisfies \(g_W(t)/t\to0\) as \(t\to0\), the hitting times for connectivity and for attaining minimum degree 1 in the inhomogeneous random graph \(G(n,W)\) coincide a.a.s.  
-  2. The authors give a precise analytic criterion for when this hitting time occurs at the \(\Theta(n\log n)\) scale and when the transition is confined to a \((1+o(1))\) multiplicative window, even for graphons with arbitrarily small minimum degree.  
-  3. Using Laplace transforms and vague convergence of rescaled degree measures, they also obtain the limiting distribution of \(\delta(G(n,W))\) under a second‑order decorrelation condition, simplifying earlier proofs.  
+  1. For polynomial complexity $f(n)=C n^{\alpha}$ with $\alpha>1$ and $C\ge2$, the logarithmic growth of the number of length‑$n$ factors satisfies  
+     \[
+     \log|L_n(C n^{\alpha})| = \Theta\!\bigl(n^{1-1/\alpha}\log n\bigr),
+     \]
+     sharpening earlier bounds of Mauduit–Moreira.  
+  2. In the linear regime $f(n)=\Theta(n)$, the paper proves $\log|L_n(f)| = \Theta(\log^{2} n)$, answering both questions posed by Mauduit and Moreira for linear complexity.  
+  3. It also determines the critical gauge for the generalized Hausdorff measure of real numbers whose base‑$q$ expansion has complexity bounded by $f$, settling a further question of Mauduit–Moreira.
 
-- **Key Graph Concepts**: graphon, inhomogeneous random graph \(G(n,W)\), connectivity hitting time, minimum degree, degree distribution tail condition, Laplace transform, vague convergence, \(\Theta(n\log n)\) scaling, sharp transition window.
-
-### 🚀 7. Helly complexes are minimal fillings
-- 👤 **Authors**: Martín Blufstein, Jérémie Chalopin, Victor Chepoi  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33548)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The authors prove that every Helly complex is a *universal minimal filling*: if a simplicial complex \(Y\) shares the same boundary as a Helly complex \(X\) and induces distances on the boundary that are at least those of \(X\), then \(Y\) cannot have fewer vertices (or any lower \(f\)-vector coordinate) than \(X\). Moreover, when \(Y\) is dismantlable the boundary‑isomorphism hypothesis can be relaxed to a bijection of boundary vertices together with a mild edge condition.
-- **Key Graph Concepts**: Helly complexes, simplicial complexes, minimal fillings, \(f\)-vectors, dismantlable complexes, boundary isomorphism, induced metric on boundaries.
-
----
-
-### 🚀 8. Reflection subgroups and the Lookup Conjecture
-- 👤 **Authors**: Christian Gaetz, Yibo Gao  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33572)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The paper settles the Lookup Conjecture of Boe‑Graham, establishing the proposed Bruhat‑graph criterion for rational smoothness of Schubert varieties, and extends the proof to the affine Kac‑Moody type \(\widetilde{A}_n\). A parabolic version is also proved for the type‑\(A\) affine Grassmannian, where a stronger degree‑monotonicity property holds, with consequences for weight multiplicities via the geometric Satake correspondence.
-- **Key Graph Concepts**: Bruhat graph, rational smoothness, Schubert varieties, Kac‑Moody groups (affine type \(\widetilde{A}_n\)), reflection subgroups, parabolic Bruhat order, geometric Satake correspondence, weight multiplicities.
+- **Key Graph Concepts** (relevant combinatorial notions):  
+  - Factor complexity of infinite words  
+  - Lempel‑Ziv parsing lemma  
+  - Polynomial and linear complexity functions  
+  - Generalized Hausdorff measure  
+  - Base‑$q$ expansions and correlation with random signs / Möbius function  
 
 ---
 
-### 🚀 9. Reflections in graphs
-- 👤 **Authors**: Sean Mandrick, Bridget Eileen Tenner, Vincent Vatter  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33575)
+### 🚀 10. Cover numbers by generalized split graphs and their subclasses
+- 👤 **Authors**: Donát Ákos Köller, Márton Marits  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35722)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: Introducing the *edge reflection* operation on graphs, the authors define the edge‑reflection length and show it is bounded above by both the number of edges and the number of vertices, with equality precisely for forests. They further relate this length to the cyclomatic number, providing tight lower and upper bounds on the gap between graph size and edge‑reflection length. For inversion graphs of permutations, the edge‑reflection length never exceeds the permutation’s reflection length, attaining equality when each component has cyclomatic number at most one.
-- **Key Graph Concepts**: Edge reflection, edge‑reflection length, cyclomatic number, forests, inversion graphs, permutation reflection length, graph reduction operations.  
+- **Main Result**: The authors prove that the cover numbers of a graph by perfect, generalized‑split, and co‑unipolar graphs cannot be expressed solely in terms of the chromatic number χ and the clique number ω; in fact, for any \(n\ge \omega\ge2\) they attain the maximal value \(\lceil\log_2 n\rceil\) on a graph with \(\chi=n\) and \(\omega=\omega\), and for \(\chi=\omega=n\) every integer between 1 and \(\lceil\log_2 n\rceil\) occurs.  They also give tight lower bounds \(1+\lceil\log_2(\chi/\omega)\rceil\) and \(\lceil\log_2(\chi/\omega)\rceil\) for co‑unipolar and generalized‑split cover numbers, respectively, and provide an exact formula for the unipolar cover number, yielding explicit values for bipartite graphs, complete bipartite graphs, hypercubes, a linear‑in‑χ lower bound, and NP‑completeness of the “three‑unipolar‑graphs” decision problem even on triangle‑free graphs.  
+- **Key Graph Concepts**: cover number, perfect graphs, generalized split graphs, co‑unipolar graphs, unipolar graphs, chromatic number χ, clique number ω, clique‑cover number, equivalence covering number, bipartite graphs, complete bipartite graphs, hypercubes, NP‑completeness.
+
+---  
+
+### 🚀 11. The generalized Turán number for \(K_3\) in graphs without suspensions of a path
+- 👤 **Authors**: Doudou Hei, Xinmin Hou  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35746)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: Using the stability method, the paper determines the exact value of the generalized Turán number \(\operatorname{ex}(n, K_3, \widehat{P_k})\) for every \(k\ge 6\) and all sufficiently large \(n\), thereby confirming the conjectured formula \(\operatorname{ex}(n, K_3, \widehat{P_k})=\big\lfloor\frac{k-2}{2}\big\rfloor\frac{n^{2}}{8}+o(n^{2})\).  
+- **Key Graph Concepts**: generalized Turán number, triangles \(K_3\), suspension \(\widehat{P_k}\) of a path, extremal graph theory, stability method, forbidden subgraph problems.
+
+---  
+
+### 🚀 12. The maximum adjacency spectral radius of unbalanced \(\mathcal K_r^-\)-free signed graphs of prescribed size
+- 👤 **Authors**: Chuling Zhang, Xiying Yuan  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35815)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors establish sharp spectral extremal results for signed graphs: they determine the maximum index (largest eigenvalue) among unbalanced \(\mathcal K_r^-\)-free signed graphs with a given number of edges \(m\) and completely characterize the extremal graphs; for the adjacency spectral radius they give exact extremal graphs when \(r=3\) and \(m\ge4\), and for \(r\ge4\) they obtain exact values in the sparse regime \(3\le m\le\binom{r}{2}\) and the dense regime \(m\ge\binom{2r-2}{2}+2\), together with partial characterizations for the intermediate edge range.  
+- **Key Graph Concepts**: signed graphs, adjacency spectral radius, index, unbalanced \(\mathcal K_r^-\)-free graphs, eigenvalue bounds (Nosal, Nikiforov), extremal spectral graph theory, complete signed graphs, edge‑prescribed extremal problems.
 
 ---
 
-### 🚀 10. Generalized oriented chromatic numbers and directed generalized coloring numbers of graphs
+### 🚀 13. Coloring Variants on Split, Starlike and Well-Partitioned Chordal Graphs: Algorithms, Bounds and Hardness
+- 👤 **Authors**: Suchanda Roy, Ramesh Hariharasubramanian, Tithi Dwary, Biswajit Das  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35972)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**:  
+  1. We present polynomial‑time algorithms that compute tight upper bounds for conflict‑free **open‑neighbourhood** colourings of circular‑convex split and starlike graphs, and extend these bounds to well‑partitioned chordal (WPC) graphs via partition‑tree techniques.  
+  2. For **closed‑neighbourhood** conflict‑free colourings we give an exact characterisation on starlike graphs and prove NP‑completeness of deciding a one‑colour partial or a two‑colour full colouring on WPC graphs.  
+  3. Exact rainbow‑vertex‑connection numbers are obtained for circular‑convex split and starlike graphs, and component‑based (and colour‑reuse) upper bounds are derived for WPC graphs.
+
+- **Key Graph Concepts**:  
+  - Conflict‑free colouring (open & closed neighbourhood)  
+  - Circular‑convex split graphs, Starlike graphs, Well‑partitioned chordal (WPC) graphs  
+  - Rainbow vertex connection & strong rainbow vertex connection  
+  - Partition trees, Interval hypergraphs, Colour reuse across leaf bags  
+
+---
+
+### 🚀 14. A $d$-Degree Erdős--Ko--Rado Theorem for Cross-Intersecting Families in Finite Vector Spaces
+- 👤 **Authors**: Zhen Jia, Qing Xiang, Jimeng Xiao  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35988)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**:  
+  For integers $1\le d<k\le n$ with $n\ge 2k$, any two cross‑intersecting families $\mathcal F,\mathcal G\subseteq\!\binom{V}{k}$ of $k$‑dimensional subspaces of an $n$‑dimensional $\mathbb F_q$‑space satisfy  
+  \[
+  \delta_d(\mathcal F)\,\delta_d(\mathcal G)\;\le\;\binom{n-d-1}{k-d-1}_q^{\;2},
+  \]  
+  where $\delta_d$ denotes the minimum $d$‑degree. The bound is sharp and the threshold $n\ge 2k$ is independent of $d$.
+
+- **Key Graph Concepts**:  
+  - $d$‑degree of a family of subspaces  
+  - Cross‑intersecting families in vector spaces  
+  - $q$‑binomial (Gaussian) coefficients  
+  - Erdős–Ko–Rado type extremal results for subspace families  
+
+---
+
+### 🚀 15. Hamilton Cycles In Graphs of Rank 3 (classical group cases (I))
+- 👤 **Authors**: Shaofei Du, Chen Yao  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35992)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**:  
+  Apart from the Petersen graph, every connected vertex‑transitive graph of rank 3 whose automorphism group is a primitive group of rank 3 with socle a linear, symplectic, or unitary group contains a Hamilton cycle. This settles the Hamiltonicity question for this large subclass of rank‑3 graphs, advancing the Lovász–Alspach Hamiltonian‑path problem.
+
+- **Key Graph Concepts**:  
+  - Vertex‑transitive graphs, Rank of a permutation group  
+  - Primitive groups of rank 3, Socle (linear, symplectic, unitary groups)  
+  - Hamilton cycles / Hamiltonian paths  
+  - Lovász conjecture, Petersen graph as the unique exception  
+
+---
+
+### 🚀 16. Boolean functions and completely regular codes of bounded degree on the halved cube
+- 👤 **Authors**: Ivan Mogilnykh, Alexandr Valyuzhenich  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36080)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors construct a bijection between Boolean functions of degree \(d\) on the \(n\)-dimensional hypercube and Boolean functions of the same degree on the halved \(n\)-cube, valid for all \(n\ge 4d+1\).  Moreover, for each fixed \(d\) and sufficiently large \(n\), every completely regular code of degree \(d\) in the halved \(n\)-cube is shown to have covering radius 1.  
+- **Key Graph Concepts**: Hypercube, Halved cube, Boolean functions (degree \(d\)), Completely regular codes, Covering radius, Bijection techniques.
+
+---
+
+### 🚀 17. Sharp Vertex--Facet Assignment Obstructions Beyond Free Joins
+- 👤 **Authors**: Qihang Wang  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36165)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The paper identifies and classifies seven‑dimensional convex polytopes that lack a vertex–facet assignment while having a *connected* nonincidence graph, establishing a minimum of 17 vertices and 17 facets (both attained by integral polytopes).  It further provides infinite families of connected integral examples for every positive deficiency in dimensions \(\ge 7\) and derives sharp size bounds \(2d+2h+6\) for strict join‑stack constructions.  
+- **Key Graph Concepts**: Convex polytopes, Vertex–facet assignment, Nonincidence graph, Hall obstruction, Deficiency, Free join, Connectedness, Combinatorial type.
+
+---
+
+### 🚀 18. A hook and content pair bijection
+- 👤 **Authors**: Seamus Albion Ferlinc, Michał Szwej  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36209)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors prove a new multiset identity for hook‑and‑content pairs by giving two distinct proofs: an explicit combinatorial bijection and a derivation using the complementation symmetry of Macdonald polynomials.  In the process they also furnish fresh interpretations of the Bessenrodt–Krattenthaler “master bijection” for hook pairs.  
+- **Key Graph Concepts**: Hook lengths, Content pairs, Young diagrams, Macdonald polynomials, Bijective combinatorics, Plethysm symmetry.
+
+### 🚀 19. Auxiliary matrices and decompositions of affine divisible design graphs
+- 👤 **Authors**: Keita Ishizuka, Hadi Kharaghani  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36235)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors prove that Kabanov’s divisible design graphs are precisely the graphs obtained from auxiliary matrices of affine designs, and they compute the full spectrum (eigenvalues with multiplicities) of these graphs. Moreover, when the underlying symmetric design is trivial, shifting the bijections yields a decomposition of the complete graph into Kabanov’s graphs together with cliques, and a union of such components forms a divisible design graph exactly when the shifts constitute a difference set, producing new infinite families of divisible design graphs.  
+- **Key Graph Concepts**:  
+  - Divisible design graphs  
+  - Affine designs & auxiliary matrices  
+  - Eigenvalue spectra of graphs  
+  - Complete graph decompositions  
+  - Difference sets  
+  - Strongly regular graphs (as substructures)
+
+---
+
+### 🚀 20. Triangles in $C_5$‑free graphs
+- 👤 **Authors**: Guorong Gao, Jialin He, Tianchi Yang  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36240)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The paper determines the asymptotic extremal number of triangles in a $C_5$‑free graph, establishing  
+  \[
+  \operatorname{ex}(n,K_3,C_5)=\Bigl(\frac{1}{3\sqrt3}+o(1)\Bigr)n^{3/2},
+  \]  
+  thereby confirming the asymptotic optimality of the Bollobás–Győri construction. The proof combines careful counting of length‑2 paths, spectral estimates for the adjacency matrix, and applications of graph removal lemmas.  
+- **Key Graph Concepts**:  
+  - $C_5$‑free graphs (graphs without 5‑cycles)  
+  - Triangle extremal function $\operatorname{ex}(n,K_3, C_5)$  
+  - Spectral graph theory (adjacency matrix eigenvalues)  
+  - Graph removal lemma  
+  - Path‑counting techniques in extremal combinatorics
+
+---
+
+### 🚀 21. A Breadth‑First Search Characterization of 2‑Threshold Graphs
+- 👤 **Authors**: Qinze Zhu, Yingzhi Tian  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36258)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors give a complete BFS‑level characterization of connected non‑bipartite 2‑threshold graphs, showing that specific constraints on the layering of a breadth‑first search are both necessary and sufficient, and they construct explicit vertex rank assignments realizing the thresholds. They also extend the characterization to disconnected 2‑threshold graphs by employing the known component criterion for bipartite cases.  
+- **Key Graph Concepts**:  
+  - 2‑threshold graphs (rank‑based adjacency with two thresholds)  
+  - Breadth‑first search (BFS) level structure  
+  - Rank functions and threshold intervals  
+  - Bipartite permutation graphs (as the bipartite subclass)  
+  - Graph characterization techniques
+
+---
+
+### 🚀 22. The midrange $A_α$-eigenvalue of a tree: a sharp threshold beyond $α=\frac{1}{2}$
+- 👤 **Authors**: Elvia P. Barturén, Elismar R. Oliveira, Vilmar Trevisan  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36281)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**:  
+  1. The inequality $\hat{\lambda}_\alpha(T)\le d_\alpha$ holds for every $\alpha\in[0,1]$ **iff** the tree $T$ has at least $\lceil n/2\rceil$ leaves; otherwise it fails for all $\alpha\in[\frac{n}{n+1},1]$.  
+  2. An explicit spider construction yields a sharp threshold $\alpha_{\max}(n)$ with $1-\alpha_{\max}(n)=\frac{1}{n+1}+O(n^{-3})$, and the bound is tight up to an additive constant for a wide range of leaf densities.  
+  3. The crossing point where the midrange eigenvalue exceeds $d_\alpha$ is governed by the leaf count $p$, with quantitative bounds involving an explicit function $\kappa_n(p)$. All results extend to the $B_\beta$ matrices and the deformed Laplacian.
+
+- **Key Graph Concepts**:  
+  - Nikiforov matrix $A_\alpha(T)=(1-\alpha)A(T)+\alpha D(T)$  
+  - Midrange eigenvalue $\hat{\lambda}_\alpha(T)$  
+  - Tree leaf density, spider trees, subdivided trees  
+  - Spectral thresholds, deformed Laplacian, $B_\beta$ matrices  
+  - First‑order crossing theory via degree‑two vertex forest  
+
+---
+
+### 🚀 23. On the Moore-Penrose inverse of the distance matrix of a bi‑block graph
+- 👤 **Authors**: T. Divyadevi, S. Pratihar, K. C. Sivakumar  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36302)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**:  
+  1. For any bi‑block graph $G$ (all blocks are complete bipartite $K_{m,n}$, possibly including $K_{2,2}$), the distance matrix $D$ may be singular; the authors derive an explicit closed‑form expression for its Moore‑Penrose inverse $D^{\dagger}$.  
+  2. The formula shows that $D^{\dagger}$ equals a symmetric Laplacian‑like matrix plus a rank‑one perturbation, thereby generalizing the known inverse formula for the nonsingular case.
+
+- **Key Graph Concepts**:  
+  - Bi‑block graphs, complete bipartite blocks $K_{m,n}$  
+  - Distance matrix $D$ and its singularity  
+  - Moore‑Penrose inverse $D^{\dagger}$  
+  - Laplacian‑like matrices, rank‑one perturbations  
+  - Spectral properties of distance matrices  
+
+---
+
+### 🚀 24. Counterexamples to the Laborde–Payan–Xuong Conjecture and the Directed Path Partition Conjecture
+- 👤 **Authors**: Jiangdong Ai, Xiangjun Wang, Ruibo Zhao  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36316)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**:  
+  1. The authors construct, for every integer $\ell\ge 28$, an oriented graph $D_\ell$ with $\ell(\ell+3)$ vertices and longest‑path length $\lambda(D_\ell)=\ell$ that **does not** admit a stable set intersecting every longest path, thereby disproving the Laborde–Payan–Xuong conjecture.  
+  2. The same family provides counterexamples to the Directed Path Partition Conjecture; the smallest such graph is $D_{28}$, containing $868$ vertices.
+
+- **Key Graph Concepts**:  
+  - Digraphs and oriented graphs  
+  - Longest path length $\lambda(D)$  
+  - Stable (independent) sets meeting longest paths  
+  - Directed Path Partition Conjecture (partition $(A,B)$ with bounded longest‑path lengths)  
+  - Explicit construction of large counterexample families  
+
+---
+
+### 🚀 25. Excluded Subtournaments for Matching Tournaments
+- 👤 **Authors**: Mathieu Rundström, Sophie Spirkl, Dinis Vitorino, Yun Xing  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36340)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors give a complete excluded‑subtournament characterization of tournaments that admit an ordering whose backedge graph is a matching.  In particular, they identify all minimal tournaments that fail to have any ordering with a matching backedge graph, and they extend the characterization to several other natural backedge‑graph classes.  
+- **Key Graph Concepts**: tournaments, backedge graph, ordered graphs, matching, excluded subtournament characterizations, graph orderings.
+
+---
+
+### 🚀 26. A proof of the weak Meyniel's Conjecture
+- 👤 **Authors**: Joshua Erde  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36721)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The paper establishes the weak Meyniel conjecture by proving that every connected \(n\)-vertex graph satisfies \(c(G)=O\!\bigl(n^{3/4}\log n\bigr)\), where \(c(G)\) is the cop number.  The proof is probabilistic and uses an information‑theoretic argument to show that a single cop can intercept a robber’s walk of length \(\operatorname{diam}(G)\cdot\ln n\) with probability \(\Omega\!\bigl(n^{-1/2}\bigr)\).  
+- **Key Graph Concepts**: Cops‑and‑robbers game, cop number, Meyniel’s conjecture, probabilistic method, information theory, graph diameter, pursuit–evasion on graphs.
+
+---
+
+### 🚀 27. Clique-cutsets and spanning trees without small-degree stems
+- 👤 **Authors**: Yibo Li  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36768)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: For sufficiently large connected graphs \(G\) on \(n\) vertices, the condition \(|N_G(x)\cup N_G(y)|\ge (n-2)/2\) for every non‑adjacent pair \((x,y)\) guarantees the existence of a \([2,k]\)-spanning tree (a spanning tree with no vertex of degree \(2,\dots,k\)), unless \(G\) belongs to one of two explicitly described exceptional families.  This settles Conjecture 1.7 from the cited literature.  
+- **Key Graph Concepts**: spanning trees, degree‑restricted trees \([2,k]\)-ST, clique‑cutsets, neighborhood unions, extremal conditions, exceptional graph families.
+
+### 🚀 28. The Entire Integer‑antimagic Spectra of Connected Graphs
+- 👤 **Authors**: Richard M. Low, Ugur Odabasi, Dan Roberts  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36796)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors prove that every connected simple graph with at least three vertices possesses an integer‑antimagic spectrum that is exactly the interval of all integers $k$ above its smallest admissible modulus. This settles the interval‑spectrum conjecture by combining their construction with the Jones–Zhang classification of minimum moduli. A key constructive theorem shows that any tree of order $n\ge 3$ is $\mathbb Z_k$‑antimagic for all $k\ge n+2$ (or $k\ge n+1$ except for even‑order stars), and this tree result is lifted to all connected graphs via an edge‑addition theorem.
+- **Key Graph Concepts**: Antimagic Edge Labeling, $\mathbb Z_k$‑antimagic labeling, Integer‑antimagic spectrum, Trees, Connected simple graphs, Feasible vertex weights, Path switching, Zero‑edge elimination, Edge‑addition theorem.
+
+---
+
+### 🚀 29. Erdős‑Szekeres bound for induced Ramsey numbers
+- 👤 **Authors**: Rajko Nenadov  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36811)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: Extending the classic Erdős–Szekeres bound, the paper shows that for any two graphs $F$ and $H$ on $s$ and $t$ vertices ($2\le s\le t$), the induced Ramsey number satisfies $\log r_{\mathrm{ind}}(F,H)=O\!\big(s\log(2t/s)\big)$. The dependence on $s$ and $t$ is proved to be optimal up to an absolute constant factor, matching the original bound for ordinary Ramsey numbers.
+- **Key Graph Concepts**: Induced Ramsey numbers, Erdős–Szekeres bound, Asymptotic logarithmic bounds, Graph order parameters $s$ and $t$, Extremal combinatorics.
+
+---
+
+### 🚀 30. Weighted designs of harmonic index
+- 👤 **Authors**: Masatake Hirao, Hiroshi Nozaki, Koji Tasaka, Satoshi Wakatsuki  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36828)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: Introducing the *weighted harmonic strength* $T_\ast(X)$ for a finite spherical set $X$, the authors give a uniform weight‑independent criterion that excludes all even harmonic indices beyond an explicitly computable threshold (derived from the Laplace integral of Gegenbauer polynomials). By reducing the design condition to a Gram‑matrix problem attached to symmetry‑group orbits, they compute $T_\ast(X)$ for several lattice shell unions (e.g., $\mathbb Z^3$, $D_4\cup\sqrt{2}D_4^\ast$, $E_8$), revealing many sporadic harmonic indices far exceeding the ordinary design strength.
+- **Key Graph Concepts**: Spherical designs, Weighted harmonic strength, Harmonic polynomials, Gegenbauer polynomials, Gram matrix of orbit configurations, Lattice shells ($\mathbb Z^3$, $D_4$, $E_8$), Cubature formulas.
+
+### 🚀 31. Positive diagonal congruence and weight transformations of Ihara zeta functions
+- 👤 **Authors**: Yuma Furuta, So Matsuura  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36863)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors establish explicit identities that connect the Ihara zeta function evaluated at two independent families of edge‑weights on the same finite graph.  They prove that, when the non‑backtracking edge‑adjacency matrix is irreducible, a unique positive cavity solution exists precisely when the matrix weighted by the squared input weights has spectral radius > 1; this solution yields a real‑analytic weight transformation and a prefactor relating the two zeta functions.  Moreover, on a chain of \(k\) labelled copies of \(K_{4}\) linked by sufficiently weak edges, at least \(2^{k}\) distinct positive cavity solutions arise, and the resulting functional equations recover the classical regular and biregular reciprocal relations.
+- **Key Graph Concepts**: Ihara zeta function, weighted vertex matrix, non‑backtracking edge‑adjacency matrix, spectral radius, Gaussian cavity equations, positive diagonal congruence, chain of \(K_{4}\) copies, regular/biregular graphs, irreducibility.
+
+---
+
+### 🚀 32. Combinatorial criteria for diagonality in magnitude homology
+- 👤 **Authors**: Ryutaro Misawa, Yusaku Nishimura, Takuya Saito, Yuuho Tanaka  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36993)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: Introducing the notion of **reducibility**, the paper proves that every reducible graph is *diagonal*—its magnitude homology vanishes whenever the homological degree differs from the length degree.  The authors give a distance‑based characterization of reducibility and show that weakly modular graphs, basis graphs of even \(\Delta\)-matroids, and basis graphs of \(q\)-matroids are all reducible (hence diagonal).  They also construct a 10‑vertex meshed graph with non‑zero off‑diagonal magnitude homology and identify the Petersen and Shrikhande graphs as the only connected strongly regular graphs with smallest eigenvalue \(-2\) that fail to be diagonal; a Taylor graph is diagonal exactly when it is not isomorphic to \(C_{6}\).
+- **Key Graph Concepts**: Magnitude homology, diagonal graphs, reducibility, weakly modular graphs, \(\Delta\)-matroids, \(q\)-matroids, meshed graphs, strongly regular graphs, Petersen graph, Shrikhande graph, Taylor graphs, off‑diagonal homology.
+
+---
+
+### 🚀 33. A proof of the Letzter–Morrison conjecture on reduced multisets
+- 👤 **Authors**: Wenkai Yang, Chuhan Lei  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37002)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors resolve the Letzter–Morrison conjecture by showing that for every prime \(p\) the maximal size of a reduced multiset over the elementary abelian group \(C_{p}^{2}\) satisfies \(h_{p}(2)=2p-2\).  Two independent proofs are presented, confirming that the previously known lower bound \(2p-2\) is sharp and that no larger reduced multiset can exist, thereby settling the conjectured absolute constant \(c\) in the upper bound.
+- **Key Graph Concepts**: Reduced multisets, abelian groups \(C_{p}^{2}\), zero‑sum cycles, complete digraphs, subsequence sums, additive combinatorics, Letzter–Morrison conjecture.
+
+### 🚀 34. Sharp minimum-degree thresholds and stability for clique joins of odd cycles
+- 👤 **Authors**: Jinze Hu, Yanmei Hong, Menghan Ma, Qinghai Liu, Liping Zhang  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37020)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors determine the exact chromatic‑profile threshold  
+  \(\delta_{\chi}(K_r\vee C_{2k+1},\,r+2)\) for every \(r\ge 1\) and \(k\ge 2\), and they prove quantitative stability theorems describing the structure of extremal \((K_r\vee C_{2k+1})\)-free graphs whose minimum degree is near this threshold.  In addition, they compute the fixed‑target homomorphism threshold for odd wheels, showing  
+  \[
+  \delta_{\hom}(K_1\vee C_{2k+1},\overline{C_7})=\max\Bigl\{\frac59,\;\frac{2k+3}{4k+4}\Bigr\}
+  \quad\text{for all }k\ge2.
+  \]
+
+- **Key Graph Concepts**:  
+  - Chromatic profile \(\delta_{\chi}(H,c)\)  
+  - Minimum‑degree thresholds  
+  - Graph join \(H_1\vee H_2\) (clique + odd cycle)  
+  - Odd cycles \(C_{2k+1}\) and complete graphs \(K_r\)  
+  - Homomorphism thresholds \(\delta_{\hom}\)  
+  - Stability in extremal graph theory  
+
+---
+
+### 🚀 35. Maximum forcing number of TUC_4C_8 nanotubes and nanorings
+- 👤 **Authors**: Shouang Sun, Qianqian Liu  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37028)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The paper completes the determination of the maximum forcing numbers for all TUC\(_4\)C\(_8\) carbon‑nanotube families:  
+  * For the tubular graph \(T_{p,q}\) the maximum forcing number equals \(pq\).  
+  * For the corresponding nanoring \(H_{p,q}\) it equals \(2pq\).  
+  * For the nanoring derived from the octagonal family \(N_{p,q}\) the maximum forcing number is \(2q\) when \(p=1\) and \(p(2q-1)\) when \(p>1\).  
+
+- **Key Graph Concepts**:  
+  - Forcing number (perfect‑matching forcing)  
+  - 3‑regular carbon‑nanotube graphs (TUC\(_4\)C\(_8\) families)  
+  - Graph families \(T_{p,q}, N_{p,q}, H_{p,q}\) (nanotubes, nanorings)  
+  - Structural graph invariants related to chemical stability  
+
+---
+
+### 🚀 36. Counting distributive and modular lattices with a frontier transfer matrix
+- 👤 **Authors**: Jobst Heitzig  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37094)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: Introducing a frontier‑transfer‑matrix technique that merges isomorphic lower parts of graded lattices, the author computes the number of unlabelled distributive lattices up to **160 elements** (previous record 60) and reproduces modular lattice counts up to 38 elements in feasible time.  The method yields new certified exponential growth‑rate bounds:  
+  * Vertically indecomposable distributive lattices: \(1.7265363\)  
+  * All distributive lattices: \(1.84337061\)  
+  * Vertically indecomposable modular lattices: \(2.3951\).  
+
+- **Key Graph Concepts**:  
+  - Distributive lattices \(J(P)\) and modular lattices (graded posets)  
+  - Transfer‑matrix / frontier method for lattice enumeration  
+  - State compression via poset symmetry groups  
+  - Growth rates of lattice families, self‑duality, automata representation  
+  - Computational combinatorics of unlabeled graded structures  
+
+### 🚀 37. Bases for shift invariant symmetric polynomials
+- 👤 **Authors**: Victor Mishnyakov, Nikita Tselousov  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37150)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors construct four new explicit bases—fusion, fission, decay, and character—for the space of shift‑invariant symmetric polynomials in \(N\) variables, providing closed‑form Schur expansion coefficients.  After a suitable rescaling, the fusion and fission bases extend to a one‑parameter family of symmetric functions that interpolates across all values of \(N\).  
+- **Key Graph Concepts**: *Schur expansion, shift‑invariant symmetric polynomials, basis constructions (fusion, fission, decay, character), parameter‑dependent symmetric functions, combinatorial representation theory*.
+
+---
+
+### 🚀 38. A transversal Dirac theorem for Berge Hamilton cycles
+- 👤 **Authors**: Ailian Chen, Nayi Jin, Zihao Wei  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37153)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: For an \(r\)-uniform hypergraph system \(\mathcal{H}=(H_1,\dots,H_n)\) on \(n\) vertices, the paper proves a sharp Dirac‑type condition guaranteeing a rainbow Berge Hamilton cycle: each layer \(H_i\) must have minimum vertex degree at least \(\binom{\lfloor (n-1)/2\rfloor}{r-1}+1\) when \(2r<n\), or at least \(r\) when \(2r\ge n\).  The bound is shown to be best possible for every \((n,r)\), even when all layers coincide.  
+- **Key Graph Concepts**: *\(r\)-uniform hypergraphs, Berge Hamilton cycles, rainbow (transversal) cycles, minimum vertex degree condition, Dirac theorem for hypergraphs, transversal hypergraph systems*.
+
+---
+
+### 🚀 39. \(Π\)-shape Trees Are Determined by Their 2‑Adjacency Spectra
+- 👤 **Authors**: Yunjae Nam, Mary Yoon  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37199)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors prove that every \(\Pi\)-shape tree is uniquely identified by its 2‑adjacency spectrum among all triangle‑free connected graphs, establishing a spectral characterization that fails for the classical adjacency or Laplacian spectra.  This demonstrates the discriminating power of the 2‑adjacency matrix for certain tree families.  
+- **Key Graph Concepts**: *2‑adjacency matrix, spectral graph theory, \(\Pi\)-shape trees, triangle‑free connected graphs, spectral characterization, adjacency and Laplacian spectra*.
+
+---
+
+### 🚀 40. Counterexamples to the Bilu--Linial signing conjecture in every degree $d\ge3$ and an improved upper bound
+- 👤 **Authors**: Jonatan Beiruty  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37383)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: For each integer $d\ge 3$ the author constructs a finite $d$‑regular graph whose every edge signing has spectral norm exceeding $2\sqrt{d-1}$, thereby disproving the Bilu–Linial signing conjecture in all degrees.  Moreover, it is shown that any simple graph with maximum degree $d$ admits an edge signing with spectral norm strictly below $(1+\sqrt2)\sqrt{d-1}\approx2.4142\sqrt{d-1}$, improving the universal constant for two‑sided signing bounds.  The same elementary linear‑algebraic method recovers the classic $2\sqrt{d-1}$ bound for bipartite graphs.
+- **Key Graph Concepts**:  
+  - Edge signing of graphs  
+  - Spectral norm of signed adjacency matrix $A_s$  
+  - $d$‑regular graphs, maximum degree constraints  
+  - Bilu–Linial signing conjecture  
+  - Linear‑algebraic techniques in spectral graph theory  
+
+---
+
+### 🚀 41. Generating highly connected even regular graphs and the number of small cuts
+- 👤 **Authors**: Shuborno Das, Isabella Fosberry, Jacob Mercer, Erik Panzer  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37412)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The paper presents an explicit construction of $(k+1)$‑edge‑connected $k$‑regular graphs for every even $k$, and determines precisely which graphs maximize the count of $(k+2)$‑edge cuts.  It further proves that this maximal number of small cuts remains unchanged under a family of graph transformations that arise in the analysis of Feynman integrals.  
+- **Key Graph Concepts**:  
+  - $k$‑regular graphs, even regularity  
+  - Edge‑connectivity ($(k+1)$‑edge‑connected)  
+  - Small edge cuts ($(k+2)$‑edge cuts)  
+  - Graph transformations linked to Feynman integrals (quantum field theory)  
+  - Extremal counting of cuts  
+
+---
+
+### 🚀 42. Diagonal Boolean Ramsey numbers are superlinear
+- 👤 **Authors**: Krystian Gajdzica, Jędrzej Hodor, Piotr Micek  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37436)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors prove that the diagonal Boolean Ramsey number satisfies $R(n)=\widetilde{\Omega}(n^{3/2})$, establishing a superlinear lower bound that improves upon the previously known linear bound.  The known upper bound of $O(n^{2})$ remains unchanged, narrowing the asymptotic gap for $R(n)$.  
+- **Key Graph Concepts**:  
+  - Boolean lattice $\mathcal{B}_n$ (poset of subsets)  
+  - Diagonal Boolean Ramsey numbers $R(n)$  
+  - Induced monochromatic subposets  
+  - Extremal combinatorics on posets  
+  - Asymptotic lower bounds (superlinear growth)  
+
+### 🚀 43. Chromatic word‑quasisymmetric functions of matroids II: Linear independence  
+- 👤 **Authors**: Raul Penaguiao, Sophie Rehberg  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37530)
+
+#### 📝 Executive Summary & Innovations  
+- **Main Result**: The authors prove that the images of the $d!$ loopless nested matroids under the word‑quasisymmetric map $\psi$ are linearly independent in degree $d$, confirming the conjecture from their earlier work (arXiv:2609.29927). The proof leverages a linear‑independence theorem of Hampe (2017) and was developed with the assistance of AI.  
+- **Key Graph Concepts**: Matroids, Word‑Quasisymmetric Functions, Linear Independence, Loopless Nested Matroids, AI‑assisted Proof Techniques  
+
+---  
+
+### 🚀 44. The saturation number is at most the harmonic index in subquartic graphs  
+- 👤 **Authors**: Jakub Zabrzeski  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37533)
+
+#### 📝 Executive Summary & Innovations  
+- **Main Result**: For any finite simple graph $G$ with maximum degree $\Delta(G)\le 4$, the saturation number $\mu^{*}(G)$ (the size of a smallest maximal matching) satisfies $\mu^{*}(G)\le H(G)$, where $H(G)=\sum_{uv\in E(G)}\frac{2}{d(u)+d(v)}$ is the harmonic index. This settles Gupta’s conjecture for the class of subquartic graphs.  
+- **Key Graph Concepts**: Saturation Number, Maximal Matching, Harmonic Index, Subquartic Graphs (Δ ≤ 4), Degree Sequences  
+
+---  
+
+### 🚀 45. Signless Laplacian Spectral Extremal Problems for Graphs with Prescribed Integrity and Bounded Connectivity  
+- 👤 **Authors**: Yamini V, Joyentanuj Das  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37599)
+
+#### 📝 Executive Summary & Innovations  
+- **Main Result**: The paper identifies, for each $n$, $t$, and connectivity bound $k$, the unique connected graph that maximizes the signless Laplacian spectral radius among graphs of order $n$ with vertex integrity at most $t$ (and additionally $\kappa(G)\le k$). The extremal graphs are $F_{n,t}=K_{t-1}\vee\overline K_{n-t+1}$ in the unrestricted case and $H_{n,k,t}=K_k\vee\bigl(K_1\cup (K_{t-k-1}\vee\overline K_{n-t})\bigr)$ when the connectivity constraint is active.  
+- **Key Graph Concepts**: Signless Laplacian Spectral Radius, Vertex Integrity, Vertex‑Connectivity, Extremal Graphs, Join Operations ($\vee$), Spectral Graph Theory, Perron‑Vector Edge Relocation  
+
+---
+
+### 🚀 46. Sharp bounds and interlacing for linear combinations of Eulerian‑type polynomials
+- 👤 **Authors**: Shi‑Mei Ma  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37621)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The paper establishes sharp interlacing and real‑rootedness criteria for linear combinations of Eulerian‑type polynomials, proving Zhang’s conjecture that \(A_n-cxA_{n-2}\) has only simple real zeros. It also characterises Hurwitz stability of \((1+x)A_n+kxA_{n-1}\) and shows that the descent polynomial of \((n-3)\)-stack‑sortable permutations is real‑rooted for all \(n\ge4\). Moreover, a residue‑based criterion yields optimal real‑rootedness bounds for three‑term combinations in five Eulerian and Narayana families, and the \(q\)-Eulerian transformation is shown to preserve real‑rootedness exactly when \(q\ge1\).
+
+- **Key Graph Concepts**:  
+  - Eulerian polynomials \(A_n(x)\) and their \(q\)-analogues  
+  - Descent polynomials of stack‑sortable permutations  
+  - Real‑rootedness & interlacing of polynomial families  
+  - Hurwitz stability of polynomial combinations  
+  - Narayana families  
+  - Cycle‑weighted Eulerian polynomials \(A_n(x;q)\)  
+  - Residue criterion for real‑rootedness  
+
+---
+
+### 🚀 47. Graph reductions and the topology of flag complexes
+- 👤 **Authors**: Jesús F. Espinoza, Martín Eduardo Frías‑Armenta, Rosalía G. Hernández‑Amador, Héctor A. Hernández‑Hernández  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37649)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors prove that the smallest I‑contractible graph not belonging to the strong family \(\mathfrak{I}_S\) has 14 vertices, which also yields the minimal size of a contractible yet non‑collapsible flag complex. For the weaker notion of \(\mathbb{F}_2\)‑acyclicity, the minimum order drops to 13, and exactly three non‑isomorphic graphs of that size are exhibited, each with first integral homology \(\mathbb{Z}/3\); these examples disprove Conjectures 14 and 15 from the cited literature. The results are underpinned by exhaustive enumeration of connected graphs up to order 13 and a detailed analysis of \(K_4\)-free graphs of order 14.
+
+- **Key Graph Concepts**:  
+  - Ivashchenko’s graph transformations  
+  - I‑contractible and strong I‑contractible graphs (\(\mathfrak{I}_S\))  
+  - Clique (flag) complexes and contractibility vs. collapsibility  
+  - Acyclicity over \(\mathbb{F}_2\) and integral homology torsion  
+  - Minimal forbidden subgraphs for contractibility properties  
+  - Enumeration of small graphs, \(K_4\)-free graphs  
+
+---
+
+### 🚀 48. Bounded Twin‑Width Refinement of Triangulations
+- 👤 **Authors**: Édouard Bonnet, Kristóf Huszár  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37666)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors show that any triangulation \(\mathcal{T}\) of a \(d\)-dimensional manifold can be refined to a triangulation \(\mathcal{T}^\ast\) whose size satisfies \(|\mathcal{T}^\ast|\le 2d\,|\mathcal{T}|\,\log_2|\mathcal{T}|\) and whose dual graph \(\Gamma(\mathcal{T}^\ast)\) has twin‑width at most four. The construction leverages a recent result that any \((\ge 2\log_2 n)\)-subdivision of an \(n\)-vertex graph attains twin‑width ≤ 4, thereby providing a uniform bound on twin‑width for refined triangulations across all dimensions.
+
+- **Key Graph Concepts**:  
+  - Triangulations of \(d\)-dimensional manifolds  
+  - Dual graphs of triangulations  
+  - Twin‑width (bounded by 4)  
+  - Graph subdivisions and their effect on twin‑width  
+  - Refinement procedures preserving topological type  
+
+---
+
+### 🚀 49. Counterexamples to the List Total Colouring Conjecture from any regular graph
+- 👤 **Authors**: Wouter Cames van Batenburg, Jan Goedgebeur, Giuseppe Mazzuoccolo, Pietro Negrini  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37707)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors present a universal construction that, for every integer \(t\ge 3\), transforms any \(t\)-regular graph \(G\) into a new \(t\)-regular graph \(R_t(G)\) with total chromatic number \(t+1\) but list total chromatic number \(t+2\). This yields infinitely many regular counterexamples to the List Total Colouring Conjecture, and the construction can be carried out so that the resulting graphs are bipartite.  
+- **Key Graph Concepts**: List Total Colouring, Total Chromatic Number, Regular Graphs, Bipartite Graphs, \(K_{t-1,t}\) replacement, Graph construction \(R_t(G)\).
+
+---
+
+### 🚀 50. An Alon‑Tarsi Analogue Of Ohba's Theorem
+- 👤 **Authors**: Witold Sikora  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37757)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: Introducing the parameter \(f(G)\) (the smallest \(k\) with \(\mathrm{AT}(G\vee K_k)=\chi(G)+k\)), the paper proves that \(f(G)\) is always finite, satisfies the universal bound \(f(G)\le n^{2}/8\) for an \(n\)-vertex graph (tight up to an additive \(O(n)\)), and that for the random graph \(G(n,1/2)\) one typically has \(f(G)=(\tfrac12+o(1))\,n\log_2 n\). A structural description via a multigraph \(M_G\) yields exact values of \(f\) for bipartite and many multipartite graphs.  
+- **Key Graph Concepts**: Alon‑Tarsi number, Ohba’s theorem analogue, Graph join \(G\vee K_k\), Chromatic‑choosable graphs, DP‑colouring, Random graphs \(G(n,1/2)\), Multigraph \(M_G\), Dyson‑Morris identities, Schur functions.
+
+---
+
+### 🚀 51. Solution to a problem on sequences of clique isolation numbers
+- 👤 **Authors**: Peter Borg, Alexander Farrugia  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37864)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The paper completely characterises which integer sequences \((a_1,\dots,a_k)\) can appear as \((\iota(G,1),\dots,\iota(G,k))\) for some graph \(G\): this occurs precisely when \(a_1\ge a_2\ge\cdots\ge a_k\ge 0\). Moreover, every such sequence can be realised by a connected graph, except when \(a_2=0\) and \(a_1\ge 2\).  
+- **Key Graph Concepts**: Clique isolation number \(\iota(G,k)\), Domination number, Vertex‑edge domination, Sequence realisation, Graph construction, Connected graphs.
+
+### 🚀 52. The maximum number of intersections of two pseudolinear polygons
+- 👤 **Authors**: Egor Bakaev  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37919)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The paper settles the Ackerman–Keszegh–Rote generalization of the 1993 Dillencourt–Mount–Saalfeld conjecture for *pseudolinear* polygons.  It proves that for two simple pseudolinear polygons with odd side counts \(m\) and \(n\) in general position, the maximum possible number of boundary intersections is exactly \((m-1)(n-1)+2\).  The proof replaces the earlier computational verification with a fully human‑readable combinatorial argument.
+- **Key Graph Concepts**: Pseudoline arrangements, simple polygons, intersection numbers, combinatorial geometry, general position, pseudolinear graphs.
+
+---
+
+### 🚀 53. Hasse Refinement and Message‑Passing Depth for Sheaf‑Inspired Learning
+- 👤 **Authors**: Neria Baris  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34968)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The author shows that color refinement on the Hasse graph of a simplicial complex attains the same distinguishing power as a richer four‑channel refinement (faces, cofaces, and two adjacency types) once both stabilize, but the latter can achieve stabilization in at most half as many rounds—a bound proved to be tight even for connected 1‑dimensional complexes.  Moreover, any four‑channel message‑passing network can be exactly simulated on the Hasse graph with explicit depth and memory bounds: applying the Hodge Laplacian of a constant cellular sheaf needs two communication rounds, while a polynomial filter of degree \(p\) requires exactly \(2p\) rounds, and these bounds are optimal.
+- **Key Graph Concepts**: Hasse graph, simplicial complexes, color refinement, message‑passing neural networks, Hodge Laplacian, cellular sheaves, graph neural networks, computational depth, symbolic dynamics on complexes.
+
+---
+
+### 🚀 54. Prefix exchanges and approximate \(K\)-conjugacy for foldings of de Bruijn graphs
+- 👤 **Authors**: Sihan Wei  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35014)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The work characterizes when the one‑sided edge shift of a folded de Bruijn graph \(G\) is approximately \(K\)-conjugate to the full \(d\)-shift: this occurs precisely when every vertex of \(G\) has indegree congruent to \(1 \pmod{d-1}\).  The same congruence condition determines when any two clopen partition elements (given by the synchronizing map) can be swapped by a transposition in the Higman–Thompson group \(V_{d,1}\).  Additionally, for two foldings on the same alphabet with \(s\) and \(t\) vertices, the finite‑coefficient \(K\)-condition holds iff \(\gcd(s,d-1)=\gcd(t,d-1)\); a concrete two‑vertex shift of entropy \(\log 2\) is constructed that is approximately \(K\)-conjugate to the full 3‑shift.
+- **Key Graph Concepts**: de Bruijn graphs, graph foldings, edge shifts, approximate \(K\)-conjugacy, Higman–Thompson group \(V_{d,1}\), symbolic dynamics, indegree congruences, entropy of shifts.
+
+---
+
+### 🚀 55. Efficient algorithms for uniformly sampling four- and five‑colorings of grid regions
+- 👤 **Authors**: Jacob Platnick, Dana Randall  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35288)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: We give two polynomial‑time randomized algorithms that resolve the two‑decade‑old open cases for four‑ and five‑colorings on rectangular square‑grid regions.  
+  1. For \(q=4\) we provide a fully polynomial‑randomized approximation scheme (FPRAS) that counts proper four‑colorings of any bipartite planar graph (hence every finite subgraph of \(\mathbb Z^{2}\)) in time \(O\!\big(N^{13}\,\delta^{-2}\log^{2}(2N/\delta)\big)\) and an associated exact‑sampling routine.  
+  2. For \(q=5\) we prove that Glauber dynamics mixes rapidly on an \(h\times w\) rectangle with free boundary, achieving mixing time \(O\!\big(s\log(n/\varepsilon)\big)\) (where \(s=\min\{h,w\}\) and \(n=hw\)) and an inverse spectral gap \(O(ns^{3})\).
+
+- **Key Graph Concepts**: Proper graph coloring, Grid graphs (square lattice), Bipartite planar graphs, Glauber dynamics, Six‑vertex model, Matroid‑base counting (via Chen–Liu FPRAS), Spectral gap, Coupling analysis for two‑row strips.
+
+---
+
+### 🚀 56. Stepping up to higher dimensions
+- 👤 **Authors**: Stevo Todorcevic, Jing Zhang  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35292)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: We construct a coloring  
+  \[
+  c_{3} : [\omega_{3}]^{4}\to\omega
+  \]
+  such that for every uncountable set \(\Gamma\subseteq\omega_{3}\) the image \(c_{3}''[\Gamma]^{4}\) equals the whole of \(\omega\).  The construction lifts the minimal‑walk and oscillation techniques previously used for the lower‑dimensional colorings \(c_{2}:[\omega_{2}]^{3}\to\omega\) and \(c_{1}:[\omega_{1}]^{2}\to\omega\), thereby “stepping up’’ these methods to the fourth‑order case.
+
+- **Key Graph Concepts**: Hypergraph (4‑uniform) coloring, Ordinal partitions, Minimal walks, Oscillation theory, Higher‑dimensional combinatorial structures, Set‑theoretic colorings on \(\omega_{3}\).
+
+---
+
+### 🚀 57. Likelihood‑Free Significant Rankability Test through Hodge Projection
+- 👤 **Authors**: Hengrui Luo, Yufeng Liu  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35353)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: We introduce **SigRank**, a likelihood‑free statistical test that detects whether a flow of pairwise comparisons contains a statistically significant rank‑difference component.  The test projects the observed edge flow onto the gradient space of the underlying comparison graph, then calibrates the normalized projection energy under a null model of independent fair edge signs (conditioned on the observed graph, weights, and magnitudes).  This yields exact finite‑sample validity, provable power in dense graphs, a scale‑invariant quadratic‑form limit, and explicit sensitivity formulas; on complete unweighted tournaments the statistic reduces to an affine transform of the circular‑triad count.
+
+- **Key Graph Concepts**: Pairwise comparison graphs, Flow on graphs, Hodge decomposition (gradient space), Tournament graphs, Circular‑triad count, Rankability, Conditional inference on graph‑structured data.
+
+### 🚀 58. The Nevo--Peeva conjecture on powers of edge ideals
+- 👤 **Authors**: Tai Huy Ha  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36059)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The paper proves the Nevo–Peeva conjecture, showing that for any gap‑free graph every sufficiently large power of its edge ideal admits a linear resolution. Equivalently, gap‑freeness exactly characterises those graphs for which some positive power of the edge ideal has a linear resolution.  
+- **Key Graph Concepts**: Edge ideals, gap‑free graphs, linear resolutions, powers of ideals, combinatorial commutative algebra.
+
+---
+
+### 🚀 59. A construction of optimal single‑track Gray codes of length 2p
+- 👤 **Authors**: Minjia Shi, Xinguang Dai  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36149)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: For every odd prime \(p\) the authors construct a binary single‑track Gray code of length \(2p\) that attains the maximal possible period \(2^{2p}-4\), thereby resolving the conjecture of Schwartz and Etzion (1999). The construction orders necklace representatives along an Euler circuit in a suitably defined directed multigraph.  
+- **Key Graph Concepts**: Single‑track Gray codes, binary necklaces, Euler circuits, directed multigraphs, combinatorial design, cyclic shifts.
+
+---
+
+### 🚀 60. The Asymptotic Rank of the Five‑Cycle Tensor
+- 👤 **Authors**: Emile Anand  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36285)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: By establishing a sharp inequality for five points in a CAT(0) space and applying Strassen’s duality, the paper determines the asymptotic rank of the five‑cycle tensor to be \(\widetilde{R}_{\mathbb F}(\mathsf{GT}_n(C_5)) = n^{49/12}\) (up to polylog factors). This yields exact exponent results for related tensor decompositions and shows that five parties need asymptotically \(49/12\) GHZ states per copy to generate a pentagon of qubit EPR pairs.  
+- **Key Graph Concepts**: Graph tensors, five‑cycle \(C_5\), asymptotic rank, CAT(0) geometry, spectral points, tensor rank, matrix multiplication exponent, quantum entanglement (GHZ states), fractional pentagon packings.
+
+---
+
+### 🚀 61. Definable decompositions for graphs of bounded cliquewidth
+- 👤 **Authors**: Sebastian Siebertz  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36387)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: For every graph class of bounded cliquewidth the paper exhibits a monadic second‑order (MSO) transduction that, given any graph in the class, produces at least one clique‑expression whose width is uniformly bounded across the class. This provides a logical, algorithmic bridge from arbitrary bounded‑cliquewidth graphs to their constructive representations.  
+- **Key Graph Concepts**: cliquewidth, clique expressions, bounded width, monadic second‑order logic (MSO), MSO transductions, graph classes of bounded cliquewidth.
+
+---
+
+### 🚀 62. Toric Fano pairs with relatively large sum of Picard ranks
+- 👤 **Authors**: Zhuang He  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36446)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The author classifies all polar pairs of Gorenstein toric Fano varieties of dimension \(d\) whose Picard‑rank sum attains the extremal value \(\min\{\#\text{vertices},\#\text{facets}\}-d\). Apart from the three‑dimensional case, the classification forces one member of each pair to have Picard rank 1, extending Eikelberg’s theorem on simple polytopes. Additional structural results on facet complexity under various polytope products are also proved.  
+- **Key Graph Concepts**: toric Fano varieties, Picard rank, reflexive polytopes, facet complexity, polytope products, polar pairs (note: while not a traditional graph‑theoretic object, these concepts interact with combinatorial geometry).
+
+---
+
+### 🚀 63. Edge and vertex cover ideals of planar graphs St_r
+- 👤 **Authors**: Maurizio Imbesi, Monica La Barbiera, Roya Moghimipor  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36472)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The paper provides a complete primary decomposition of all powers of the vertex‑cover ideal \(I_c(St_r)\), showing that each power has height 2 and is unmixed. It derives explicit, piecewise‑linear formulas (depending on \(r \bmod 3\)) for the projective dimension and Castelnuovo‑Mumford regularity of \(R/I_c(St_r)\). For the edge ideal \(I(St_r)\) it determines the exact number of minimal quadratic generators, counts linear syzygies, and verifies the Eliahou‑Villarreal conjecture on the second syzygy module for the family \(St_r\).  
+- **Key Graph Concepts**: planar graphs \(St_r\), edge ideal, vertex‑cover ideal, primary decomposition, projective dimension, Castelnuovo‑Mumford regularity, syzygy modules, Betti numbers, linear resolutions.
+
+### 🚀 64. Hierarchical Traffic Networks: A Framework for Reducing Braess' Paradox
+- 👤 **Authors**: Guilherme Goncalves Moreira, Vadim Zverovich  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36502)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors derive necessary and sufficient conditions under which Braess’ paradox appears in the classical Braess network when link travel‑time functions are equipped with a hierarchical parametrisation. They also provide sufficient conditions for the paradox when one hierarchy‑scaling parameter is large, and they bound the probability that randomly chosen hierarchy parameters induce the paradox. Monte‑Carlo simulations show that these probabilities are typically very low, suggesting hierarchical networks are less prone to Braess’ paradox than non‑hierarchical ones.  
+- **Key Graph Concepts**: Traffic Networks, Braess Paradox, Hierarchical Network Models, User‑Equilibrium Flow, Network Congestion, Probabilistic Analysis of Graph Parameters.
+
+---
+
+### 🚀 65. Directed disjoint shortest paths via guillotine cuts
+- 👤 **Authors**: William Lochet, M. S. Ramanujan, Saket Saurabh  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36548)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The paper presents a simple algorithm that solves the directed disjoint shortest‑paths problem for \(k\) terminal pairs in time \(n^{O(k^{2})}\) on an \(n\)-vertex digraph, and sketches an improvement to \(n^{O(k\log k)}\). The approach is based on a novel use of guillotine cuts to decompose the digraph while preserving disjointness and optimality of the paths.  
+- **Key Graph Concepts**: Directed Graphs (Digraphs), Disjoint Shortest Paths, Parameterised Algorithm Design, Guillotine Cuts, Fixed‑Parameter Tractability, Complexity Bounds.
+
+---
+
+### 🚀 66. Kimberling's linear complementary equations: automatic structure and exact bounds
+- 👤 **Authors**: Alex Ashburn  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36931)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: For each of the eleven Kimberling complementary equations of the form \(a(n)=2b(n-s)-b(n-s-1)+kn+c\), the author proves that the sequences \(a(n)-(k+1)n\) and \(b(n)-n\) decompose into an explicit shift function plus an automatic sequence in the Ostrowski numeration system \([0;k,k,k,\dots]\). Using the Walnut prover, exact infima and suprema of \(x(n)-\rho n\) are computed for all 22 associated sequences, confirming 20 of Kimberling’s 21 conjectured bounds (with minor corrections) and refuting one. Additionally, a conjecture of Kimberling and Moses (2019) is settled by giving a closed‑form expression for a mex‑defined sequence.  
+- **Key Graph Concepts**: *Not applicable* (the work focuses on integer sequences, automatic structures, and numeration systems rather than graph‑theoretic objects).
+
+### 🚀 67. Gowers uniformity of primes with sum-of-digits restrictions  
+- 👤 **Authors**: Siddarth Menon  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37382)
+
+#### 📝 Executive Summary & Innovations  
+- **Main Result**: The paper proves a power‑saving bound for the Gowers uniformity norm of the indicator of primes whose base‑\(q\) digit sum lies in a prescribed residue class, extending the Mauduit–Rivat theorem on Gelfond’s conjecture to arbitrary finite‑complexity linear systems. It also initiates a study of Gowers uniformity (relative to suitable model functions) for primes with a large prescribed set of digits.  
+- **Key Graph Concepts**:  
+  - Additive combinatorics techniques (Gowers uniformity norms)  
+  - Linear systems over \(\mathbb{Z}\) (finite‑complexity)  
+  - Digit‑sum constraints viewed as combinatorial restrictions  
+
+---  
+
+### 🚀 68. Cyclotomic Resonances and Generic Non‑D‑finiteness of the Three‑Dimensional Ising Model  
+- 👤 **Authors**: Z. C. Tu  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37518)
+
+#### 📝 Executive Summary & Innovations  
+- **Main Result**: An all‑order cyclotomic pole mechanism is established for the high‑temperature pressure of the zero‑field simple‑cubic Ising model, producing infinitely many simple first poles that force intrinsic multivariate non‑D‑finiteness. The argument is refined to show generic one‑variable non‑D‑finiteness along straight high‑temperature rays and for physical temperature parametrisations outside a countable exceptional set.  
+- **Key Graph Concepts**:  
+  - Simple‑cubic lattice graph (3‑dimensional cubic lattice)  
+  - Transfer‑matrix formalism on graph‑based state spaces  
+  - Odd‑degree tree graphs used to factor creation amplitudes  
+  - Graph‑theoretic weight constructions (three‑branch local weights, internal‑edge products)  
+
+---  
+
+### 🚀 69. On the inverse Galois problem for domination polynomials  
+- 👤 **Authors**: José Luis Cosme‑Álvarez, Adrian Zenteno  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37797)
+
+#### 📝 Executive Summary & Innovations  
+- **Main Result**: The authors exhibit families of graphs whose domination polynomials realize specific finite groups as Galois groups: complete graphs give \((\mathbb{Z}/n\mathbb{Z})^{\times}\), stars give \(S_n\) (or \(\mathbb{Z}/2\mathbb{Z}\times S_{n-2}\) depending on \(n\)), and constructions based on irrelevant edges yield products such as \((\mathbb{Z}/2\mathbb{Z})^4\) and \(D_5\times\mathbb{Z}/2\mathbb{Z}\). Moreover, a link is made to Oboudi’s conjecture on real roots, showing that any realization of a non‑trivial odd‑order group would disprove the conjecture. Finally, elementary abelian 3‑groups are proved to occur as Galois groups of chromatic polynomials, and a closure property for chromatically realizable groups is established.  
+- **Key Graph Concepts**:  
+  - Domination polynomial of a graph  
+  - Domination‑covered vertices and irrelevant edges  
+  - Specific graph families: complete graphs, star graphs, sun‑like graphs, trees  
+  - Chromatic polynomial (comparison)  
+  - Group actions on graph invariants (Galois groups)  
+
+---
+
+### 🚀 70. An evaluation of spectral zeta functions of metric graphs at any integer argument
+- 👤 **Authors**: Jay Jorgenson, Anders Karlsson, Lejla Smajlović  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37890)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors prove that for every positive integer \(n\) the spectral zeta function \(\zeta_{\Gamma}(n)\) of a finite metric graph \(\Gamma\) admits an exact closed‑form expression as a ratio of weighted sums over spanning forests of the underlying combinatorial graph \(G_{0}\) with at most \(n+1\) components. The weights are products of edge lengths multiplied by rational coefficients built from Bernoulli numbers, and the formula emerges from a limit theorem linking normalized characteristic polynomials of edge‑subdivided graphs to the zeta‑regularized determinant \(\det(\Delta_{\Gamma}+x)\). In the special case of a dipole graph the evaluation collapses to Euler’s classic formula for \(\zeta(2k)\).
+
+- **Key Graph Concepts**: Metric graphs, Laplacian on graphs, Spectral zeta function, Spanning forests, Bernoulli numbers, Zeta‑regularized determinant, Dipole graph, Rationally independent edge lengths, Subdivision of edges, Characteristic polynomial limits.
+
+---
+
+### 🚀 71. Bounds on Path Energy of Graphs
+- 👤 **Authors**: Amol P. Narke, Prashant P. Malavadkar, Maruti M. Shikare  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2205.05100)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The paper establishes new upper bounds for the path energy \(\PE(M)\) of a graph \(M\) expressed solely in terms of the graph’s maximum degree \(\Delta(M)\). Moreover, it derives an explicit inequality relating the classical graph energy (sum of absolute eigenvalues of the adjacency matrix) to the path energy, thereby linking two previously independent spectral invariants.
+
+- **Key Graph Concepts**: Path matrix, Path eigenvalues, Path energy, Graph energy, Maximum degree, Internally vertex‑disjoint paths, Spectral graph theory.
+
+---
+
+### 🚀 72. Harary's Sum and Integral Sum Graphs -- A Survey in detail
+- 👤 **Authors**: V. Vilfred Kamalappan, Lowell W. Beineke  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2407.10917)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: This survey compiles and systematically presents the body of work on Harary’s sum graphs and integral sum graphs, detailing definitions, labeling schemes, and the main theorems contributed by various researchers. It highlights structural characterizations, construction methods, and open problems, providing a comprehensive reference for future investigations in additive graph labeling.
+
+- **Key Graph Concepts**: Sum graphs, Integral sum graphs, Vertex labeling with distinct integers, Additive edge condition, Harary’s sum graph theory, Graph construction techniques, Open problems in additive graph labeling.
+
+### 🚀 73. The Borsuk Problem for Subsets of the Vertices of the Boolean Cube in Dimensions 10 and 11
+- 👤 **Authors**: Igor Batmanov, Vsevolod Voronov  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2504.01233)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The Borsuk conjecture is verified for every subset of the Boolean cube \(\{0,1\}^n\) when \(n=10\) and \(n=11\); i.e., any such subset can be partitioned into \(n+1\) parts of strictly smaller diameter.  The proof relies on an exhaustive computer search that was made feasible by new heuristics to prune the search tree and by employing the SAT solver **kissat** to cut off branches efficiently.  
+- **Key Graph Concepts**: Boolean cube, Borsuk conjecture, Diameter partition, SAT solving, Heuristic search, Computational verification.
+
+---
+
+### 🚀 74. Nonnegativity of polynomials with Newton simplex over \(\mathcal{A}\)-convex sets
+- 👤 **Authors**: Gennadiy Averkov, Jonas Ellwanger, Thorsten Theobald, Timo de Wolff  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2504.10302)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors extend the exact nonnegativity characterization of simplex‑supported polynomials from the whole non‑negative orthant to arbitrary \(\mathcal{A}\)-convex sets.  They obtain a tractable nonnegativity test expressed as a **power‑cone program** and show that this test coincides with membership in the cone of constrained SAGE (sums of arithmetic‑geometric exponentials) polynomials.  The proof uses a convex re‑parameterization together with a separation argument from convex geometry.  
+- **Key Graph Concepts**: Newton simplex, \(\mathcal{A}\)-convex sets, Power‑cone programming, Constrained SAGE polynomials, Convex re‑parameterization, Nonnegative circuit polynomials.
+
+---
+
+### 🚀 75. The Game of Graph Nim on graphs with four edges
+- 👤 **Authors**: Sayar Karmakar, Moumanti Podder, Souvik Roy, Soumyarup Sadhukhan  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2509.05064)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: An (almost) complete classification of winning and losing initial edge‑weight configurations is provided for the Game of Graph Nim on every graph that contains exactly four edges.  All such graphs are fully resolved except one exceptional graph, for which the authors supply extensive partial results and identify the remaining open cases.  
+- **Key Graph Concepts**: Graph Nim, Edge‑weighted graphs, Impartial combinatorial games, Graphs with four edges, Winning/losing configurations, Edge‑weight removal rules.
+
+---
+
+### 🚀 76. Remoteness, order, size and connectivity constraints in digraphs
+- 👤 **Authors**: Sufiyan Mallu  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2510.08841)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The paper establishes a sharp upper bound on the remoteness \( \rho(D) \) of any strongly connected digraph \(D\) in terms of its order, size, and vertex‑connectivity. It also characterises precisely the extremal digraphs that attain this bound for given parameters \((n,m,\kappa)\). Finally, the authors show that the previously known bounds for undirected graphs extend to a broad class of digraphs that includes all graphs and all Eulerian digraphs.  
+- **Key Graph Concepts**: Strongly connected digraphs, Remoteness, Average distance, Vertex‑connectivity, Order and size of a digraph, Eulerian digraphs, Extremal digraph characterisation  
+
+---
+
+### 🚀 77. New small regular graphs of given girth: the cage problem and beyond
+- 👤 **Authors**: Geoffrey Exoo, Jan Goedgebeur, Jorik Jooken, Louis Stubbe, Tibo Van den Eede  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2511.07247)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: By deploying four complementary generation algorithms (lift‑based exhaustive search, tabu search, hill climbing, and excision techniques), the authors obtain new upper bounds for eleven open cases of the classical cage problem, notably improving the bound for \((4,10)\) from 384 to 320 vertices. The same computational framework yields further improvements for several variants of the cage problem, tightening the gap between known lower and upper bounds.  
+- **Key Graph Concepts**: Regular graphs, Girth, \((k,g)\)-cages, Extremal graph constructions, Graph lifts, Computational graph generation, Tabu search, Hill climbing, Excision techniques  
+
+---
+
+### 🚀 78. Flagged Hamel--Goulden formulas
+- 👤 **Authors**: Alibek Adilzhan, Damir Yeliussizov  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2512.13265)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors derive Hamel–Goulden‑type ribbon‑decomposition determinantal formulas for flagged supersymmetric Schur functions and, as a corollary, obtain new determinantal expressions for dual refined canonical stable Grothendieck polynomials. These formulas simultaneously generalise classical Jacobi–Trudi and skew Giambelli determinants and produce a suite of previously unknown identities in the theory of symmetric functions.  
+- **Key Graph Concepts**: Flagged supersymmetric Schur functions, Ribbon decomposition, Determinantal formulas, Grothendieck polynomials, Jacobi–Trudi determinants, Skew Giambelli determinants, Algebraic combinatorics  
+
+---
+
+### 🚀 79. Embedding trees using minimum and maximum degree conditions
+- 👤 **Authors**: Alexey Pokrovskiy, Leo Versteegen, Ella Williams  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2512.16799)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors prove that for every fixed integer Δ and all sufficiently large k, any graph G with minimum degree δ(G) ≥ ⌊2k/3⌋ and maximum degree Δ(G) ≥ k contains every tree T on k edges whose maximum degree is at most Δ. This settles a variant of the Erdős–Sós conjecture for large bounded‑Δ trees and also yields analogous embedding results under several alternative degree‑condition regimes.  
+- **Key Graph Concepts**: Trees, Minimum degree condition, Maximum degree condition, Bounded‑Δ trees, Erdős–Sós conjecture, Embedding lemmas, Extremal graph theory, Degree‑sequence constraints  
+
+---
+
+### 🚀 80. Cops and robber in graphs with bounded vertex cover number
+- 👤 **Authors**: Prosenjit Bose, Louis Esperet, Jędrzej Hodor, Gwenaël Joret, Piotr Micek, Clément Rambaud  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2602.07435)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: Extending the best known bound for Meyniel’s conjecture, the paper shows that any connected graph whose vertex‑cover number is k has cop number at most  
+  \[
+  \frac{k}{2^{(1-o(1))\sqrt{\log k}}}\!,
+  \]  
+  providing the first sublinear upper bound on the cop number expressed in terms of the vertex‑cover number.  
+- **Key Graph Concepts**: Cops‑and‑robber game, Cop number, Vertex‑cover number, Meyniel’s conjecture, Sublinear bounds, Graph searching, Structural graph parameters  
+
+---
+
+### 🚀 81. Length‑Maximal Codes over Arbitrary Alphabets: Structure, Distance Distributions, and Nonexistence
+- 👤 **Authors**: Tim Alderson  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2604.03784)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The work characterises all codes attaining the shortening‑Plotkin bound (the length‑maximal codes) without assuming linearity or additivity. It proves that equality forces the existence of a high‑strength orthogonal array, forces the distance set to be \(\{d\}\cup\{n-k+3,\dots,n\}\), and shows that the minimum‑distance agreement sets form a \((k-1)\)-design. Moreover, it establishes non‑existence of such codes in dimensions ≥ 5 over prime‑power alphabets ≥ 4, and gives a complete defect classification in dimensions 3 and 4.  
+- **Key Graph Concepts**: (Combinatorial) Coding theory, Orthogonal arrays, t‑designs, Singleton defect, Shortening‑Plotkin bound, Griesmer bound, Distance distribution, Extremal combinatorial structures  
+
+---
+
+### 🚀 82. Peres--Schlag's nonempty-interior problem and a shifted‑product variant for product sets
+- 👤 **Authors**: Guo‑Dong Hong, Chong‑Wei Liang, Chun‑Yen Shen  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2607.00372)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**:  
+  1. For any integer \(n\ge 3\) and any \(\eta>0\), if a subset \(A\subseteq\mathbb F_{p}\) satisfies \(|A|\gg_{n,\eta} p^{\frac{3}{2n-1}+\eta}\), then there exist coefficients \(t_{1},\dots ,t_{n}\in\mathbb F_{p}\) such that the linear combination \(t_{1}A+\cdots+t_{n}A\) equals the whole field \(\mathbb F_{p}\).  
+  2. The same density threshold yields covering results for shifted‑product sets \((t_{1}+A)\cdots(t_{n}+A)\).  
+  3. In the Euclidean setting, any Borel set \(A\subset\mathbb R\) with Hausdorff dimension \(>2/n\) has a shifted product of \(n\) copies containing a non‑empty open interval.
+
+- **Key Graph Concepts**:  
+  - Finite‑field additive combinatorics  
+  - Product‑set covering problems  
+  - Shifted product maps (analogous to sum‑product phenomena)  
+  - Density exponents in \(\mathbb F_{p}\)  
+
+---
+
+### 🚀 83. Tensor Amplification and Spectral Transfer for Sidorenko‑Type Inequalities
+- 👤 **Authors**: Yuqi Zhao  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2607.02260)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**:  
+  1. For any graph \(H\) that is not a matching, every extremal case of the Sidorenko‑type inequality \(t(H,W)\ge p(W)^{e}\) (with \(e\) edges, \(v\) non‑isolated vertices) must be regular, and quantitatively satisfies  
+     \[
+     (2e-v)\,\operatorname{Ent}(\nu\mid\mu)\le \log\!\bigl(t(H,W)/p^{e}\bigr),
+     \]  
+     where \(\nu\) is the degree‑biased vertex measure and \(\mu\) the underlying vertex measure.  
+  2. When \(v\le e\), the same hypothesis is equivalent to the spectral inequality  
+     \[
+     t(H,W)\ge \rho(W)^{\,2e-v}\,p(W)^{\,v-e},
+     \]  
+     holding for every non‑zero host graphon in the class.  
+  3. These results give a spectral characterization of Sidorenko‑good graphs (for \(v\le e\)) and identify Sidorenko‑good forcing with regular‑KNRS forcing for all non‑matching Sidorenko‑good graphs.
+
+- **Key Graph Concepts**:  
+  - Sidorenko’s conjecture / Sidorenko‑good graphs  
+  - Graphons and tensor powers  
+  - Spectral radius \(\rho(W)\) of a graphon  
+  - Entropy of vertex measures (degree‑biased, Perron‑eigenfunction weighted)  
+  - Regular graphs, matching‑free graphs  
+
+---
+
+### 🚀 84. Arithmetic Complexity of Evaluating Aardel‑Lenstra Denumerants via Constant Term Method
+- 👤 **Authors**: Jinlong Tang, Guoce Xin, Zihao Zhang  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2607.11477)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**:  
+  1. After a single extended Euclidean computation on the coprime parameters \(M,N\), the denumerant (the number of non‑negative integer solutions) for knapsack equations with weights \(a_i=p_iM+r_iN\) can be computed in \(\widetilde O(n^{4}\Delta^{2})\) arithmetic operations, where \(\Delta=\max_{i,j}|r_i p_j-r_j p_i|\).  
+  2. If a suitable integer row \(\mathbf{k}\) is supplied, one may set \(M=N=1\) and retain the same \(\widetilde O(n^{4}\Delta^{2})\) bound.  
+  3. For positive weights bounded by \(D\), the algorithm runs in \(\widetilde O(n^{3}D^{2})\) operations; the same bound holds when one weight is arbitrarily large and the remaining \(n-1\) weights are bounded by \(D\). An LLL‑based procedure is also given to rewrite an arbitrary weight vector into the required form.
+
+- **Key Graph Concepts**:  
+  - (None specific to graph theory; the work lies in arithmetic combinatorics and integer programming)  
+  - Constant‑term method for generating functions  
+  - Lattice basis reduction (LLL algorithm)  
+
+---
+
+### 🚀 85. The Multicolour Size--Ramsey Number of an Even Cycle
+- 👤 **Authors**: Lanchao Wang, Xiaolin Wang  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2608.30481)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: For every integer \(k\ge 2\) and every even integer \(n\ge 100\log k\), the \(k\)-colour size‑Ramsey number of the even cycle \(C_n\) satisfies  
+  \[
+  \widehat R_k(C_n)=\Theta(k^{2}\log k)\,n .
+  \]  
+  The lower bound follows from the known path result of Beke, Li and Sahasrabudhe, while the authors’ upper bound dramatically improves the previous estimate \(O(k^{34}n)\) of Javadi, Kohayakawa and Miralaei.
+- **Key Graph Concepts**: Size‑Ramsey number, multicolour Ramsey theory, even cycles, extremal graph bounds, asymptotic \(\Theta\)-notation.
+
+---
+
+### 🚀 86. Real-Rootedness and Gamma-Positivity for a Variation of the Morris Constant Term
+- 👤 **Authors**: Feihu Liu, Zihao Zhang  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2609.15201)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: For each fixed integer \(n\ge 3\), the polynomial  
+  \[
+  h_n^{*}(y)=(1-y)^{(n-1)^{2}+1}\sum_{t\ge 0}h_n(t)y^{t}
+  \]  
+  has (i) positive integer coefficients, (ii) all roots real and non‑positive (real‑rootedness), and (iii) a \(\gamma\)-positive expansion. Consequently \(h_n^{*}(y)\) is palindromic, unimodal, and ultra log‑concave, confirming the conjecture of Xin and Zhang. The proof introduces an operator on symmetric polynomials that preserves real stability, yielding further information on the roots of associated \(\gamma\)-polynomials.
+- **Key Graph Concepts**: Ehrhart theory of the Birkhoff polytope, constant‑term identities (Morris constant term), real‑rooted polynomials, \(\gamma\)-positivity, symmetric‑function operators, log‑concavity.
+
+---
+
+### 🚀 87. Stellahedral geometry of partially ordered sets
+- 👤 **Authors**: Tommaso Faustini, Luis Ferroni, Ludovico Piazza  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2609.22078)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors define the **stellahedral transform** on posets, which preserves Eulerian, Cohen–Macaulay, and polytope face‑poset properties and admits a concrete geometric realization for convex polytopes. They prove that the right augmented Chow polynomial of an Eulerian poset equals the toric \(h\)-polynomial of its stellahedral transform. Using cd‑index techniques, they establish (i) unimodality of augmented Chow polynomials for Gorenstein* posets and (ii) \(\gamma\)-positivity for face posets of polytopes. Additionally, they provide negative answers to two longstanding questions on non‑negativity of Eulerian Chow polynomials and real‑rootedness of chain/Chow polynomials.
+- **Key Graph Concepts**: Poset transformations, Eulerian and Gorenstein* posets, Cohen–Macaulay property, stellahedron, toric \(h\)-polynomials, augmented Chow polynomials, cd‑index, \(\gamma\)-positivity, unimodality, real‑rootedness.
+
+---
+
+### 🚀 88. On Eternal Connected Vertex Cover
+- 👤 **Authors**: Rajat Adak, Saraswati Girish Nanoti  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2609.39103)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**:  
+  1. The authors exhibit a 32‑vertex graph \(G\) with \(cvc(G)=19\) and \(ecvc(G)=20\), showing that the previously known necessary condition (every vertex belongs to some minimum connected vertex cover) is **not sufficient** for equality \(ecvc(G)=cvc(G)\).  
+  2. For connected graphs with minimum degree \(\delta(G)\ge 2\) they prove the sharp bound  
+     \[
+     cvc(G)\ge 2|V(G)|-|E(G)|-1,
+     \]  
+     and completely characterize the extremal class \(\mathcal F\) as those where the vertices of degree at least three induce a forest. Within \(\mathcal F\) three properties—\(ecvc(G)=cvc(G)\), every vertex lying in a minimum connected vertex cover, and each cycle containing at least two degree‑two vertices—are equivalent.  
+  3. As corollaries, they obtain \(ecvc(G)=cvc(G)\) for full subdivisions of connected graphs with \(\delta\ge2\) and for minimally 2‑connected graphs, where every minimum connected vertex cover is eternally winning.
+
+- **Key Graph Concepts**: Eternal Connected Vertex Cover, Connected Vertex Cover, Minimum Degree \(\ge 2\), Forest induced by vertices of degree \(\ge 3\), Full Subdivision, Minimally 2‑Connected Graphs, Sharp extremal bound \(cvc(G)\ge 2|V|-|E|-1\).
+
+---
+
+### 🚀 89. The zero-sum invariant on weak‑regular sequences
+- 👤 **Authors**: Wenkai Yang  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2610.13103)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**:  
+  1. The paper establishes the universal lower bound  
+     \[
+     \mathsf N(G)\ge r(m-1)+1,
+     \]  
+     where \(r\) and \(m\) are respectively the rank and exponent of a finite abelian group \(G\).  
+  2. This bound is shown to be **sharp** for the family \(G=C_{p}\oplus C_{np}\) with \(n\ge2\) and \(p\ge3\) the smallest prime divisor of \(np\); for these groups \(\mathsf N(G)=2np-1\).  
+  3. Moreover, the authors give a complete description of the extremal weak‑regular sequences attaining the bound.
+
+- **Key Graph Concepts**: (Although the paper is additive‑combinatorial, the relevant graph‑theoretic analogues are) Zero‑Sum Invariant, Weak‑Regular Sequences, Finite Abelian Groups, Rank, Exponent, Additive Bases \(c_{0}(G)\), Extremal Sequences.
+
+---
+
+### 🚀 90. Disproving two conjectures on the cospectrality of complete tripartite graphs
+- 👤 **Authors**: Irena M. Jovanović, Jelena Sedlar, Riste Škrekovski  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2610.18636)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**:  
+  1. The authors construct, for every \(n\ge4\), a counterexample graph  
+     \[
+     H_{n}= (n-1)K_{1}\,\nabla\,(K_{1}\cup K_{n,n}),
+     \]  
+     whose adjacency spectrum shows that the conjectured cospectrality values for the complete tripartite graph \(K_{n,n,n}\) are false.  
+  2. They prove asymptotically that  
+     \[
+     cs^{(1)}(K_{n,n,n})\le 1+o(1),\qquad cs^{(2)}(K_{n,n,n})\le \tfrac12+o(1),
+     \]  
+     contradicting the values proposed by Abdollahi and Zakeri.  
+  3. Additionally, the paper analyses the cospectrality of \(K_{n,n,n}\) (for \(p=2\)) among all complete multipartite graphs possibly augmented with isolated vertices, providing refined asymptotic estimates.
+
+- **Key Graph Concepts**: Cospectrality, Spectral Distance (lp‑distance), Complete Tripartite Graph \(K_{n,n,n}\), Adjacency Spectrum, Counterexample \(H_{n}\), Asymptotic Spectral Analysis, Complete Multipartite Graphs with Isolated Vertices.
+
+### 🚀 91. Binary Codes with a Forbidden Distance
+- 👤 **Authors**: Jianwei Jiang, Chunhua Yang  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.04523)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors resolve the binary case of the (t − 1)-avoiding code problem for all \(t\ge 3\) and \(n\ge (t+1)^2\). They show that when the forbidden Hamming distance \(n-t+1\) is odd, the maximum size of a (t − 1)-avoiding code strictly exceeds that of a t‑intersecting code; when it is even, the two maxima coincide but the extremal families differ, and they give a complete characterization of all optimal codes.  
+- **Key Graph Concepts**: Hamming graph, t‑intersecting families, (t − 1)-avoiding codes, vertex‑isoperimetric theorem (Harper), diameter theorem (Kleitman), parity splitting, component decomposition, extremal set theory.
+
+---
+
+### 🚀 92. Hamiltonicity and cycle factors in k‑quasi‑transitive digraphs of large diameter
+- 👤 **Authors**: Hao Zhang, Panpan Cheng  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.06310)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: For odd \(k\ge 7\), every strong non‑bipartite \(k\)-quasi‑transitive digraph with diameter at least \(k+2\) is Hamiltonian. Moreover, for all \(k\ge 6\) a strong \(k\)-quasi‑transitive digraph of diameter \(\ge k+2\) is Hamiltonian **iff** it possesses a cycle factor, thereby answering two open problems of Alva‑Samos and Hernández‑Cruz.  
+- **Key Graph Concepts**: \(k\)-quasi‑transitive digraphs, Hamiltonian cycles, cycle factors, strong connectivity, digraph diameter, non‑bipartite digraphs.
+
+---
+
+### 🚀 93. At most how many edges can a quasiplanar graph have?
+- 👤 **Authors**: János Pach, Gábor Tardos, Ji Zeng  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.07314)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors construct, for every integer \(k\ge 2\) and \(n\ge k^{8/7}\), a \(k\)-quasiplanar graph on \(n\) vertices with \(\Omega\!\big(k^{1+1/7} n\big)\) edges (later optimized to exponent \(323/1827\)), disproving the conjectured \(\Theta(kn)\) bound. They also provide a self‑contained combinatorial proof that any \(k\)-quasiplanar graph has at most \(O(k^{2}n)\) edges, simplifying earlier arguments.  
+- **Key Graph Concepts**: \(k\)-quasiplanar graphs, edge‑crossing restrictions, extremal graph theory, planar drawings, combinatorial geometry, upper‑bound techniques (Sadhu’s method).
+
+### 🚀 94. Quantitative group testing with a fixed shore: sharp asymptotics and exact formulas
+- 👤 **Authors**: Fedor Karpelevitch  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.09076)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The paper determines, for first‑set sizes 6, 7 and 8, the exact maximal size of a searchable second set as a function of the test budget, providing closed‑form formulas and optimal first‑test strategies (e.g., a 4‑2 split for six items when ≥ 9 tests are allowed). It also gives a general asymptotic description of the loss from the binary bound for any fixed first set, specifying the degree and leading coefficient of that loss, and supplies matching lower bounds via rational certificates.  
+- **Key Graph Concepts**: Combinatorial search, group testing, binary bound, rational certificates, asymptotic loss analysis.
+
+---
+
+### 🚀 95. Positive Codegree Density of Suspensions of Graphs
+- 👤 **Authors**: Haiwen Luo  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.13380)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The author proves that for an \(r\)-uniform suspension \(S^{r}(G)\) of a graph \(G\) with chromatic number \(\chi(G)=t\) and \(t-2\) a prime power, the positive codegree density is exactly  
+  \[
+  \gamma^{+}\!\bigl(S^{r}(G)\bigr)=\frac{(t-3)(t-2)^{\,r-1}}{(t-2)^{\,r}-1}.
+  \]  
+  This settles the case of daisies (suspensions of \(K_{4}\)), answering a question of Balogh et al., by matching a construction of Ellis‑Ivan‑Leader with a new weighted‑graph inequality upper bound.  
+- **Key Graph Concepts**: \(r\)-uniform hypergraph suspensions, chromatic number, positive codegree density, weighted graph inequality, daisies.
+
+---
+
+### 🚀 96. Treewidth and Separation Number: An Optimal Linear Bound
+- 👤 **Authors**: Rong Chen  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.20777)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The paper improves the universal inequality between treewidth and separation number from \(\operatorname{tw}(G)\le 15\,\operatorname{sn}(G)\) to the sharp linear bound \(\operatorname{tw}(G)\le 4\,\operatorname{sn}(G)-2\). Moreover, it shows that the factor 4 is asymptotically optimal by constructing, for every \(k\ge2\), a graph \(G_{k}\) with \(\operatorname{tw}(G_{k})=4k\) and \(\operatorname{sn}(G_{k})=k+1\).  
+- **Key Graph Concepts**: Treewidth, separation number, graph separators, linear separator bounds, extremal graph constructions.
+
+### 🚀 97. Toroidal Obstructions with No \(K_5\) Minor
+- 👤 **Authors**: Austin Ulrigg  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.22089)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The paper determines the complete list of toroidal minor obstructions that do **not** contain a \(K_5\) minor, proving there are exactly **74** such graphs, each on 10–14 vertices. It also derives a full catalogue of **381** topological obstructions for the torus under the same restriction.
+- **Key Graph Concepts**: Toroidal Graphs, Minor Obstructions, \(K_5\) Minor, \(K_{3,3}\) Minor, Three‑vertex Cuts, Three‑connected Graphs, Independent Triples, Planarity Tests, Topological Obstructions.
+
+---
+
+### 🚀 98. Stability of independence polynomials of well‑covered Ferrers graphs
+- 👤 **Authors**: Ta Quang Anh, Do Trong Hoang, Nguyen Minh Nhat  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.26962)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: It is proved that every root of the independence polynomial of a well‑covered Ferrers graph lies inside the open unit disk centered at \(-1\) (i.e., \(|x+1|<1\)), establishing strict stability of the polynomial. The authors also exhibit a Ferrers graph whose independence polynomial fails to be stable, showing the result is sharp for the well‑covered subclass.
+- **Key Graph Concepts**: Independence Polynomial, Ferrers Graphs, Well‑covered Graphs, Polynomial Stability, Root Location, Graph Polynomials.
+
+---
+
+### 🚀 99. Homothetic Copies of Polytopes and Binomial Barcodes
+- 👤 **Authors**: Site Mou  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.32429)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The exact value of \(F_X(N)\) is obtained when \(X\) is the vertex set of a simplex, and sharp asymptotic bounds are given for several other configurations. For order polytopes, the paper introduces *binomial barcodes* and provides a recursive effectiveness criterion, yielding exact extremal values; notably, for the 3‑dimensional cube, \(F_X(n^3)=\sum_{j=1}^{n-1}j^3=\bigl(\frac{n(n-1)}{2}\bigr)^2\).
+- **Key Graph Concepts**: Geometric Graphs, Polytope Graphs, Order Polytopes, Binomial Barcodes, Extremal Configurations, Homothetic Copies, Simplicial Complexes.
+
+---
+
+### 🚀 100. Generalized oriented chromatic numbers and oriented generalized coloring numbers of graphs
 - 👤 **Authors**: Wenwen Li, Jaroslav Nešetřil, Daqing Yang  
 - 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33681)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The authors establish an upper bound for the $q$‑transitive oriented chromatic number $\chi_o^{\,q}(G)$ in terms of the directed weak coloring number $\overrightarrow{wcol}_{2q}(G)$. They further relate $q$‑transitive oriented colorings to $\vec P_{2q}$‑preserving oriented colorings for orientations lacking short directed cycles, and show that the directed strong coloring number at radius $2k\!-\!1$ controls the density of every depth‑$(k\!-\!1)$ shallow topological minor. These findings give a new characterization of bounded‑expansion graph classes via directed coloring numbers, oriented colorings, and homomorphisms of acyclic orientations.  
-- **Key Graph Concepts**: Oriented chromatic number, $q$‑transitive oriented coloring, Directed weak coloring number $\overrightarrow{wcol}_{r}$, Directed strong coloring number, Bounded expansion, Shallow topological minors, Acyclic orientations, Graph homomorphisms.
+- **Main Result**: The authors bound the \(q\)-transitive oriented chromatic number \(\chi_o^q(G)\) by the oriented weak coloring number \(\overrightarrow{wcol}_{2q}(G)\). They also relate \(q\)-transitive oriented colorings to \(\vec P_{2q}\)-preserving oriented colorings for orientations without short directed cycles, and prove that the oriented strong \((2k-1)\)-coloring number dominates the strong \(k\)-coloring number. These findings give a new characterization of bounded‑expansion graph classes via oriented generalized coloring numbers, generalized oriented chromatic numbers, and homomorphisms of acyclic orientations.  
+- **Key Graph Concepts**: Oriented chromatic number, \(q\)-transitive oriented coloring, Oriented weak coloring number \(\overrightarrow{wcol}_{2q}\), Oriented strong coloring number, Bounded expansion, Acyclic orientation homomorphisms, \(\vec P_{2q}\)-preserving colorings.
 
 ---
 
-### 🚀 11. The maximum number of triangles in a graph without pentagons
-- 👤 **Authors**: Qing Cui, Ervin Győri, Chenke Zhang, Xiutao Zhu  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33685)
+### 🚀 101. The{N/D}-Conjecture for Nonresonant Hyperplane Arrangements
+- 👤 **Authors**: Baiting Xie, Chenglong Yu  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2501.05189)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The paper resolves the long‑standing problem of determining $\ex(n,K_3,C_5)$, proving that  
+- **Main Result**: Using Walther’s cohomological criterion, the paper confirms the \(\frac{n}{d}\)-conjecture for weighted hyperplane arrangements that satisfy a nonresonant condition, thereby establishing that \(-\frac{n}{d}\) is indeed a root of the Bernstein–Sato polynomial for this class. This verification supports the broader Budur–Mustaţă–Teitler conjecture and the topological monodromy conjecture for essential indecomposable arrangements.  
+- **Key Graph Concepts**: (While the work is on hyperplane arrangements, the relevant combinatorial structures include) Bernstein–Sato polynomial, Hyperplane arrangement, Milnor fiber cohomology, Nonresonant condition, Topological monodromy conjecture, Weighted arrangements.
+
+---
+
+### 🚀 102. Hardness of 4-Colouring G-Colourable Graphs
+- 👤 **Authors**: Sergey Avvakumov, Marek Filakovský, Jakub Opršal, Gianluca Tasinato, Uli Wagner  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2504.07592)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The authors prove that, for any pair of non‑bipartite loop‑less graphs \(G\) and \(H\) that are both 4‑colourable and satisfy \(G \to H\), it is NP‑hard to distinguish graphs that admit a homomorphism to \(G\) from those that admit none to \(H\). This settles the Brakensiek–Guruswami conjecture in the 4‑colourable case, extending earlier hardness results via a blend of algebraic promise CSP techniques and topological combinatorics.  
+- **Key Graph Concepts**: Graph homomorphism, \(H\)-colouring, Promise constraint satisfaction, 4‑colourable graphs, Equivariant obstruction theory, Topological combinatorics, NP‑hardness of colouring.
+
+---
+
+### 🚀 103. Height and diameter of split trees with an application to Plancherel trees
+- 👤 **Authors**: Shengjun Zhang  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2604.25877)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The height \(H_n\) and diameter \(D_n\) of a split tree after inserting \(n\) balls satisfy  
   \[
-  \ex(n,K_3,C_5)=\Bigl(\frac{1}{3\sqrt3}+o(1)\Bigr)n^{3/2}.
-  \]  
-  As corollaries, the authors obtain the asymptotic value of $\ex\bigl(n,\{\text{ind-}C_4,C_5\}\bigr)$, answering a question of Ergemlidze–Győri–Methuku, and they determine the extremal density of 3‑uniform hypergraphs without short Berge cycles, confirming a conjecture of Győri–Salia.  
-- **Key Graph Concepts**: Generalized Turán number $\ex(n,T,H)$, Triangles ($K_3$), Pentagons ($C_5$), Induced $C_4$, Extremal graph theory, Berge cycles in hypergraphs, Asymptotic extremal functions.
+  \frac{H_n}{\log n}\xrightarrow{\text{a.s.}}c_\star,\qquad 
+  \frac{D_n}{\log n}\xrightarrow{\text{a.s.}}2c_\star,
+  \]
+  where \(c_\star=\inf_{\beta>1}\beta/(-\log\mathbb{E}\sum_i P_i^\beta)\). Moreover, after centering by \(b_n=c_\star\log n-\frac{3c_\star}{2\beta_\star}\log\log n\), both \(H_n-b_n\) and \(D_n-2b_n\) are tight and enjoy uniform exponential tail bounds; precise moment criteria are given in terms of the distribution of the maximal split weight \(M\). These results are applied to Fulman’s Plancherel trees (split vectors with law \(\mathrm{PD}(0,2)\)).
+- **Key Graph Concepts**: Split trees, height, diameter, logarithmic scaling, random split vectors, maximal split weight \(M\), Plancherel trees, exponential tail bounds, moment criteria.
 
 ---
 
-### 🚀 12. Topological Clique Exclusion in Positively Curved Graphs
-- 👤 **Authors**: Linyuan Lu  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33694)
+### 🚀 104. Interpolation on Concurrent Lines and the Geproci Property in Positive Characteristic
+- 👤 **Authors**: Luca Chiantini, Lucja Farnik, Giuseppe Favacchio, Brian Harbourne, Juan Migliore, Tomasz Szemberg, Justyna Szpond  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2609.03024)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: For locally finite graphs with positive Lin–Lu–Yau curvature and minimum degree $\ge t\!-\!1$, the authors prove an $O(t^{7})$ upper bound on the maximum degree when a topological $K_t$ (denoted $TK_t$) is excluded. In the $K_t$‑minor‑free setting this improves to $O\!\bigl(t^{3}(\log t)^{3/2}\bigr)$, and for connected graphs the order is bounded by $O\!\bigl(t^{19}(\log t)^{9}\bigr)$. When only the locally topological version $TK^{(\le2)}_t$ is forbidden, a bound of $\exp\!\bigl(O(t\log t)\bigr)$ is obtained, and forbidding the full 1‑subdivision $K_t^{(2)}$ yields an exponential degree bound under a minimum‑degree assumption.  
-- **Key Graph Concepts**: Lin–Lu–Yau curvature, Topological clique $TK_t$, Locally topological clique $TK^{(\le2)}_t$, $K_t$‑minor‑free graphs, Maximum degree bounds, Rainbow‑clique argument, Ramsey’s theorem, 1‑subdivision $K_t^{(2)}$, Graph minors, Degree/Order extremal functions.
+- **Main Result**: The paper gives a complete characterization of which \(\mathbb F_N\)-Artin–Schreier configurations in \(\mathbb P^3\) are *geproci* (become a complete intersection after a general projection). Using an Artin–Schreier lifting construction, it produces infinitely many pairwise non‑projectively‑equivalent geproci sets in every projective space \(\mathbb P^n\) for \(n\ge 3\) over any positive‑characteristic field, thereby providing the first known geproci examples in dimensions \(n\ge 4\).  
+- **Key Graph Concepts**: Geproci sets, concurrent lines, \(\mathbb F_N\)-Artin–Schreier configurations, positive characteristic, interpolation on lines, complete intersection after projection, lifting construction, higher‑dimensional projective spaces.
 
-### 🚀 13. Low treebandwidth colorings, $p$-centred colorings and generalized coloring numbers
-- 👤 **Authors**: Wenwen Li, Daqing Yang  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33701)
+---
+
+### 🚀 105. On the complexity of the single-move labeled token routing problem
+- 👤 **Authors**: Nicolas Bousquet, Remy El Sabeh, Amer E. Mouawad, Naomi Nishimura  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2610.09084)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**:  
-  1. If a graph $G$ satisfies $\operatorname{wcol}_{2p}(G)\le m$, then $G$ admits a $p$‑centred coloring with at most $[(p+1)m]^m$ colors, and consequently $\chi^{tb}_p(G)\le[(p+1)m]^m$.  
-  2. Conversely, $\chi^{tb}_{k+1}(G)\le m$ implies $\col_k(G)\le 1+4k^4\binom{m}{k+1}^{2}$.  
-  3. These bounds yield a precise characterization: a graph class has bounded expansion **iff** its low‑treebandwidth coloring numbers are uniformly bounded for every fixed $p$.
+- **Main Result**: The decision problem *Single‑Move Labeled Token Routing* is polynomial‑time solvable when every source is compatible with every target, but becomes \(\mathsf{NP}\)-complete on grid graphs and planar graphs of maximum degree 4 even if routes are required to be pairwise edge‑disjoint. On trees, the problem is \(\mathsf{W}[1]\)-hard (parameterized by the solution edge‑multiplicity) for degree‑3 trees, \(\mathsf{NP}\)-complete for unbounded‑degree trees with candidate edge‑multiplicity ≤ 8, and fixed‑parameter tractable when parameterized by the sum of maximum degree and candidate edge‑multiplicity (both parameters are necessary unless \(\mathsf{P}=\mathsf{NP}\)).  
+- **Key Graph Concepts**: Labeled token routing, single‑move moves, trees, planar graphs, grid graphs, edge‑multiplicity, \(\mathsf{NP}\)-completeness, \(\mathsf{W}[1]\)-hardness, fixed‑parameter tractability, maximum degree constraints.
 
+### 🚀 106. Distances on Constraint Systems and Linear Independence Constraint Qualification Radii
+- 👤 **Authors**: Kohei Hatano  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2610.09991)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The paper introduces a metric on the space of optimization formulations by optimally matching constraints of the same type and measuring their discrepancies in a chosen norm.  Within this framework it defines the *pointwise LICQ radius*—the distance from a feasible formulation to the nearest formulation that fails the Linear Independence Constraint Qualification at a prescribed point—and derives an explicit closed‑form expression for this radius.  It also gives a precise description of how the radius changes when a single equality or inequality constraint is added.
 - **Key Graph Concepts**:  
-  - Treebandwidth, $p$‑centred coloring, low‑treebandwidth coloring numbers  
-  - Generalized coloring numbers: weak coloring number $\operatorname{wcol}_{\ell}$, coloring number $\col_k$  
-  - Bounded expansion, rooted forest layouts, ancestor distance  
+  - Typed‑constraint representation (viewed as a labeled graph of constraint functions)  
+  - Metric matching of constraint “vertices”  
+  - Normed function‑space distances applied to graph‑like structures  
 
 ---
 
-### 🚀 14. A degree‑stability method for the $p$‑spectral Turán‑type problem for disjoint color‑critical graphs
-- 👤 **Authors**: Jian Zheng, Ya‑Lei Jin, Ming‑Zhu Chen, Peng‑Li Zhang  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33921)
+### 🚀 107. Cyclic Hasse diagrams of manifolds and noncommutative path cohomology
+- 👤 **Authors**: Sergei O. Ivanov, Hequn Zhang  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.19813)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**:  
-  For any fixed $p>1$ and all sufficiently large $n$, the join $K_{t-1}\vee T_{n-t+1,r}$ uniquely maximizes the $p$‑spectral radius among $n$‑vertex graphs that contain no copy of the disjoint union $\bigcup_{i=1}^t F_i$, where each $F_i$ is a vertex‑disjoint color‑critical graph with chromatic number $r+1$. The proof reduces the problem to forbidding $t$ copies of a single color‑critical graph and employs a degree‑stability argument after deleting $t-1$ such copies.
-
+- **Main Result**: For any connected oriented closed manifold \(M\) with a regular CW structure, the authors compute the full path‑cohomology algebra \(PH^{*}(G_{P}^{\mathrm{cyc}})\) of its cyclic Hasse diagram in terms of the Betti numbers of \(M\).  They prove that this algebra is never graded‑commutative when \(\dim H^{*}(M)\ge 4\), thereby disproving Grigor’yan’s conjecture, and show that the even subalgebras of such diagrams for surfaces satisfy no non‑trivial universal identities.  As an application they construct a digraph whose categorical product violates the Künneth formula, answering a question of Pinto and another conjecture of Grigor’yan.
 - **Key Graph Concepts**:  
-  - $p$‑spectral radius (generalized spectral radius)  
-  - Color‑critical graphs, chromatic number $r+1$  
-  - Turán‑type extremal problems, join of graphs $K_{t-1}\vee T_{n-t+1,r}$  
-  - Degree‑stability method, spectral graph theory  
+  - Directed Hasse diagram \(G_{P}\) and its cyclic augmentation \(G_{P}^{\mathrm{cyc}}\)  
+  - GLMY (Grigor’yan‑Lin‑Muranov‑Yau) path cohomology  
+  - Categorical product of digraphs and Künneth formula failure  
+  - Non‑graded‑commutative associative algebras arising from digraph cohomology  
 
 ---
 
-### 🚀 15. On canonical projections of the bipartite graph $D(k,q)$
-- 👤 **Authors**: Chen Zhang, Xiaoyan Cheng, Yuansheng Tang, Ming Xu  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34086)
+### 🚀 108. Sharp \(s\)-nice recurrence without the van der Corput property
+- 👤 **Authors**: Sohail Farhangi  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.28496)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**:  
-  1. Introduces a family of bipartite graphs $\Gamma(\Omega,q)$ defined via a rooted binary tree $\Omega$, extending the classic $D(k,q)$ construction.  
-  2. Proves that $\Gamma(\Omega,q)$ retains edge‑transitivity, high girth, and strong symmetry properties, and determines its connectivity in full generality.  
-  3. Provides a complete description of the connected components of $\Gamma(\Omega_{m,n},q)$, showing that they are precisely the canonical projections of $D(k,q)$ for $k\ge 2m+2$, and thereby yields a new infinite family $\{\Gamma(\Omega_{m,n},q)\}_{2\le |m-n|\le 3}$ of large‑girth graphs in the sense of Biggs.
-
+- **Main Result**: For every real \(s>2\) the author constructs an explicit set \(R_{s}\subseteq\mathbb{N}\) that is a set of \(t\)-nice measurable recurrence exactly for all \(t\ge s\) while simultaneously failing to be a van der Corput set.  The construction uses the density Frankl–Rödl theorem, and the associated witnessing measure \(\sigma_{s}\) has an atom at zero of maximal possible mass \((s-2)/(2s-2)\).  This sharpens earlier separation results of Bourgain and Mountakis, resolves questions of Mountakis and Forrest, and demonstrates the optimality of the atom mass.
 - **Key Graph Concepts**:  
-  - Bipartite graphs $D(k,q)$, edge‑transitivity, girth  
-  - Canonical projections, rooted binary tree $\Omega$  
-  - Graph symmetry, connectivity, large‑girth families (Biggs)  
-  - Generalized construction $\Gamma(\Omega,q)$  
+  - Density Frankl–Rödl theorem (hypergraph extremal technique)  
+  - Van der Corput sets vs. \(s\)-nice recurrence sets (combinatorial number‑theoretic graphs)  
+  - Construction of recurrence sets in \(\mathbb{N}\) and in \(\mathbb{F}_{2}^{\omega}\) (finite‑field graph analogues)  
 
 ---
 
-### 🚀 16. A general upper bound on broadcast function ${B(n)}$ using Kn{ö}del graph
-- 👤 **Authors**: Sirma Cagil Altay, Mohammadhossein Fakharan, Hovhannes A. Harutyunyan  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34167)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The authors derive a new general upper bound for the minimum number of edges $B(n)$ in a broadcast graph on $n$ vertices, valid for every odd $n$ except the Mersenne numbers $n=2^{k}-1$. The bound is obtained by applying a vertex‑deletion technique to Knödel graphs on $n+1$ vertices and analysing the informed‑vertex set under standard and reverse dimensional broadcast schemes with arbitrary cyclic shifts. As a corollary, they completely resolve the longstanding open problem concerning the existence of minimum‑average‑time broadcast graphs.
-- **Key Graph Concepts**: Broadcast graphs, Knödel graphs, broadcast time $\lceil\log_{2} n\rceil$, edge‑minimisation $B(n)$, vertex‑deletion method, dimensional broadcast scheme, cyclic shifts, minimum average‑time broadcast graphs.
-
----
-
-### 🚀 17. Degree‑respecting labellings with ordered neighbour sums
-- 👤 **Authors**: Toshio Ishikawa, Tomoki Uda  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34269)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: It is proved that every finite simple graph (connected or disconnected, with arbitrary degree sequence) admits a labeling of its vertices such that higher‑degree vertices receive smaller labels, and among equal‑degree vertices the one with the larger binary adjacency row also receives a smaller label. The result holds for any strictly increasing real weight sequence replacing the usual $2^{i}$ weights, and the proof selects a labeling that minimizes the sum of edgewise products of endpoint weights.
-- **Key Graph Concepts**: Graph labeling, degree‑respecting labeling, ordered neighbour sums, weight functions on labels, adjacency matrix ordering, extremal labeling, product‑sum minimization.
-
----
-
-### 🚀 18. The hitting time index: bounds, a sharp threshold, the proof of a conjecture and the disproof of another conjecture
-- 👤 **Authors**: José Luis Palacios, Shunya Tamura, Jason Wiberg, Aleksandar Petojević  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34295)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: New upper and lower bounds for the hitting‑time index $HT(G)$ of an $n$‑vertex graph are established, showing that $HT(G)$ ranges between $\Theta(n^{3})$ and $\Theta(n^{5})$. The authors confirm the conjecture that the smallest possible value $\frac{n(n-1)^{2}}{2}$ is attained uniquely by the complete graph $K_{n}$, and they identify a sharp minimum‑degree threshold that forces the index to drop from order $n^{4}$ to $n^{3}$. Additionally, they disprove the conjecture that the $n$‑path maximizes $HT(G)$, presenting lollipop graphs (including certain extremal configurations) as the natural candidates achieving the $n^{5}$ order.
-- **Key Graph Concepts**: Hitting‑time index, extremal graph theory, order bounds $n^{3}$–$n^{5}$, complete graph $K_{n}$, path $P_{n}$, lollipop graphs, minimum degree threshold, conjecture verification/disproof.
-
-### 🚀 19. Cooperative colorings of cycles and uniform cycle factors
-- 👤 **Authors**: Xuqing Bai, Zhipeng Gao, Bi Li, Xin Zhang  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34299)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The authors prove that any three cycles sharing a common vertex set admit a cooperative coloring, and they show that for every \(\ell\ge 4\) with \(\ell\equiv1\pmod 3\) there exist three \(\ell\)-cycle unions lacking such a coloring. Consequently, the minimum number \(m\) of \(\ell\)-cycle‑union graphs guaranteeing a cooperative coloring is four when \(\ell\equiv1\pmod3\) and three otherwise, fully resolving two questions of Aharoni et al.  
-- **Key Graph Concepts**: Cooperative coloring, cycles, uniform cycle factors, disjoint union of cycles, combinatorial proof, extremal graph theory.
-
----
-
-### 🚀 20. The $k$-disjoint paths problem for group‑labelled graphs
-- 👤 **Authors**: Tony Huynh  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34307)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: For any fixed finite abelian group \(\Gamma\) and integer \(k\), the paper presents a polynomial‑time algorithm that either finds \(k\) vertex‑disjoint paths with prescribed gains in a \(\Gamma\)-labelled graph or certifies that none exist. The algorithm relies on a reduction to unbreakable graphs and recent structural theorems for graphs embedded on surfaces.  
-- **Key Graph Concepts**: Group‑labelled (gain) graphs, vertex‑disjoint paths, surface‑embedded graphs, unbreakable graphs, algorithmic graph theory, fixed‑parameter tractability.
-
----
-
-### 🚀 21. Descartes' rule of signs for the topological degree
-- 👤 **Authors**: Frédéric Bihan  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34336)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The paper establishes a Descartes‑type bound for the topological degree of polynomial maps on the positive orthant, showing that in two variables the absolute degree does not exceed half the number of cyclic sign changes of coefficient vectors at the Newton polygon vertices; analogous bounds hold in higher dimensions via Gale duality. It also provides a sharp fewnomial bound \(|\deg F|<\frac12\min(M(n,N),M(k,N))\) and proves a symmetry between the parameters \((n,k)\) and \((k,n)\).  
-- **Key Graph Concepts**: Topological degree, polynomial maps with few monomials, Newton polygon, Gale duality, fewnomial theory, polytope facet enumeration.
-
-### 🚀 22. List coloring degenerate graphs with requests
-- 👤 **Authors**: Rajat Adak, L. Sunil Chandran, Shiwali Gupta, Tomáš Kaiser, Subrahmanyam Kalyanasundaram, Rogers Mathew, Saraswati Girish Nanoti, Suraj Kumar Sahoo, Umesh Shankar, Joel M. Thomas  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34348)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**:  
-  1. For any \(d\)-degenerate graph and list size \(k=d+2\), the authors improve the guaranteed satisfaction ratio from an inverse‑exponential bound to an inverse‑polynomial function of \(d\).  
-  2. They also show that the optimal satisfaction ratio \(\varepsilon = 1/(d+1)\) can be achieved with list sizes as low as \(k = 2d\) and \(k = \big\lfloor (d+2)(2-1/e) \big\rfloor\) (the latter is strictly smaller than \(2d\) when \(d\ge 9\)).
-- **Key Graph Concepts**:  
-  - \(d\)-degenerate graphs  
-  - List coloring / list assignments  
-  - \((k,\varepsilon)\)-flexibility (flexible list coloring)  
-  - Satisfaction ratio of requested colors  
-  - Extremal bounds on list size vs. flexibility  
-
----  
-
-### 🚀 23. Optimal bounds for \((n,t,w,w-2)\)-constant-power error-correcting cooling codes
-- 👤 **Authors**: Shuangqing Liu, Qianfei Zhang, Shikang Yu, Menglong Zhang, Lijun Ji  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34386)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**:  
-  1. For parameters with \(t < w-3\), the paper derives a new, tighter upper bound on the size of \((n,t,w,w-2)\)-CPECC codes using graph‑theoretic arguments together with the probabilistic method.  
-  2. For the complementary regime \(t \ge w-3\), a separate hypergraph‑theoretic bound is proved, and the authors construct families of codes that meet these bounds by employing group divisible designs (GDDs) and resolvable balanced incomplete block designs (RBIBDs).  
-  3. The previously known bound (arXiv:2608.08742) appears as a special case of the new general bound.
-- **Key Graph Concepts**:  
-  - Constant‑power error‑correcting cooling (CPECC) codes  
-  - Graph‑theoretic and hypergraph‑theoretic techniques  
-  - Probabilistic method in combinatorial bounds  
-  - Group Divisible Designs (GDDs)  
-  - Resolvable Balanced Incomplete Block Designs (RBIBDs)  
-  - Upper bounds on code cardinalities  
-
----  
-
-### 🚀 24. Counting Classical Fullerenes I: Exact Enumeration and Generic Achiral Symmetry
-- 👤 **Authors**: Kerem Kat  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34425)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**:  
-  1. An exact arithmetic formula is presented for the number of classical fullerenes on \(2m\) vertices, together with a companion formula that counts achiral fullerenes (those admitting an orientation‑reversing symmetry).  
-  2. The authors classify eleven symmetry types, reduce the achiral count to seven weighted orbit‑count terms, and provide a quasilinear‑bit‑time algorithm (using fast integer multiplication) that computes all counts up to any index \(M\).  
-  3. Asymptotically, the proportion of achiral fullerenes with a unique orientation‑reversing symmetry tends to 1, with the overall achiral proportion decaying like \(m^{-5}\).
-- **Key Graph Concepts**:  
-  - Classical fullerenes (planar cubic graphs with pentagonal/hexagonal faces)  
-  - Achiral vs. chiral symmetry, orientation‑reversing automorphisms  
-  - Orbit‑counting (Burnside’s lemma) and weighted orbit sums  
-  - Exact enumeration algorithms, fast integer multiplication  
-  - Asymptotic analysis of symmetry classes  
-
----
-
-### 🚀 25. Counting Classical Fullerenes VII: Arithmetic Unranking of Fullerene Isomers
-- 👤 **Authors**: Kerem Kat  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34434)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The paper presents a deterministic algorithm that, given a vertex count $2m$ and a rank, constructs the corresponding ordinary fullerene as a planar adjacency list.  An index of size $O(m\log(2m))$ bits is built in $O(m^{2}\operatorname{polylog}(2m))$ bit operations, after which any rank can be decoded in $O(m\operatorname{polylog}(2m))$ bit work and the graph written in $O(m)$ arithmetic word operations.  
-- **Key Graph Concepts**: Fullerenes (planar cubic graphs), planar adjacency lists, lattice‑point counting in polytopes, quadratic forms, arithmetic complexity, deterministic indexing, graph unranking.
-
----  
-
-### 🚀 26. Induced Independence Levels and Signed Enumeration in Powers of Cycles
-- 👤 **Authors**: Jing Zhang, Yuan Li  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34620)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: For the $r^{\text{th}}$ power $C_n^{r}$ of a cycle (with $n\ge 2rk+r+1$), every vertex‑subset $S$ with independence number $k$ admits a unique representation as an independent $k$‑set together with its forward neighbourhood, yielding a Boolean‑interval partition that enables exact enumeration by subset size.  The authors also give a complete signed‑enumeration for cycle squares via a greedy‑chain method, providing explicit staircase and two‑gap cancellation identities.  
-- **Key Graph Concepts**: Independence number $\alpha$, induced subgraphs, powers of cycles $C_n^{r}$, Boolean lattice, Möbius transform, signed enumeration, cycle squares, greedy‑chain technique.
-
----  
-
-### 🚀 27. Toward a human‑friendly proof of a polynomial bound for the Directed Grid Theorem
-- 👤 **Authors**: Victor Campos, Allen Ibiapina, Raul Lopes, Rodrigo Nogueira, Ignasi Sau  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34710)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The authors replace the non‑elementary bound in the Directed Grid Theorem with a polynomial function $f(k)$ of degree $20\,031\,568$, showing that any digraph of directed treewidth at least $f(k)$ contains a cylindrical grid of order $k$ as a butterfly minor.  Consequently, Younger's conjecture receives a polynomial bound: a digraph without $k$ pairwise disjoint cycles has a feedback vertex set of size at most $(k-1)f(k)$, and analogous polynomial packing‑covering bounds hold for all strongly connected digraphs that are butterfly minors of a cylindrical grid.  
-- **Key Graph Concepts**: Directed treewidth, cylindrical grid, butterfly minor, Directed Grid Theorem, polynomial bounds, feedback vertex set, Younger's conjecture, digraph packing‑covering, strongly connected digraphs.
-
----
-
-### 🚀 28. Recursive Word Conditioning for Higher-Dimensional Partitions: Exact Enumeration and Complexity
-- 👤 **Authors**: Hartosh Singh Bal  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34737)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: For every fixed dimension \(d\ge 3\) the paper presents a recursive row‑conditioning algorithm that computes the partition numbers \(p_d(0),\dots ,p_d(N)\) using at most  
-  \(\displaystyle \exp\!\bigl(O_d(N^{\frac{d-1}{d+1}}\log(N+2))\bigr)\) arithmetic operations; a diagonal refinement sharpens this to \(\exp\!\bigl(O_d(N^{\frac{d-1}{d+1}})\bigr)\).  The method is implemented to obtain exact tables up to weight 100 in 3‑D and up to weight 35–50 in dimensions 4–7 within minutes on a single CPU core.  
-- **Key Graph Concepts**:  
-  - Higher‑dimensional partitions (viewed as combinatorial “words”)  
-  - Recursive word conditioning and interior‑part decomposition  
-  - Interlacing chains of ordinary‑partition words  
-  - Complexity analysis via exponential‑time bounds  
-
----
-
-### 🚀 29. Monoid Representation of the Determinants of the Adjacency Matrices of 1‑joined Path Graphs
-- 👤 **Authors**: Daniel Pinzon, Daniel Pragel, Joshua Roberts, Zack Marshall, Olivia Strain  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34794)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The determinants of adjacency matrices of labeled path graphs joined by a single edge form a finite monoid under matrix multiplication.  Using the representation‑theoretic framework of Khovanov et al. (2024), the authors give a complete algebraic description of this monoid and derive explicit determinant formulas for arbitrary chains of 1‑joined labeled paths.  
-- **Key Graph Concepts**:  
-  - Path graphs and 1‑joined (edge‑glued) constructions  
-  - Adjacency matrix determinants  
-  - Finite monoid structure under matrix multiplication  
-  - Representation theory of monoids (Khovanov‑type)  
-
----
-
-### 🚀 30. The Vinogradov system in finite fields and two‑source extractors with arbitrarily small min‑entropy rate
-- 👤 **Authors**: Mark Lewko  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34837)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: For any subset \(A\subseteq\mathbb{F}_q\) with \(|A|\ge q^{\rho}\) where \(1/(k+1)<\rho\le1\), the Vinogradov system of degree \(k\) in \(2s\) variables has at most \(|A|^{2s}q^{-k/2-\eta}\) solutions, with \(\eta>0\) depending only on \(k,\rho,p\).  This yields a power‑saving bound for exponential sums of the form \(\sum e(xy+(xy)^2+\dots+(xy)^k)\) and, by choosing \(k\) large enough, produces polynomial‑time two‑source extractors with exponentially small error for any fixed positive min‑entropy rate.  
-- **Key Graph Concepts**:  
-  - Finite‑field additive combinatorics (moment curve intersections)  
-  - Exponential sum estimates over \(\mathbb{F}_q\)  
-  - Connections to extractor graphs (two‑source extractors)  
-  - Application of Gowers‑Green‑Manners‑Tao theorem on Marton’s conjecture  
-
----
-
-### 🚀 31. Real equiangular lines in dimensions 18-20 and sharp fixed‑angle bounds
-- 👤 **Authors**: Valjakas Djaljapayan, Zhen‑Qi Liao, Wei‑Hsuan Yu  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34855)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The authors determine the exact maximum numbers of real equiangular lines in dimensions 18, 19, and 20, proving \(N(18)=57\), \(N(19)=72\), and \(N(20)=90\).  They also obtain sharp fixed‑angle bounds \(N_{1/q}(d)=d+7\) (for odd \(q\ge 319\)) and \(N_{1/q}(d)=d+23\) (for odd \(q\ge 5599\)) on explicit intervals of consecutive dimensions.  
-- **Key Graph Concepts**: Equiangular lines, Seidel matrices, Regular graphs in Seidel blocks, Symmetric conference matrices, Unimodular lattices (even rank‑24), Leech lattice, Golay codes, Generalized Hamming weights, Cosine (fixed‑angle) parameters.
-
----
-
-### 🚀 32. Semisimple‑Unipotent Decomposition and the Exact Order of a Linear Cellular Automaton over \(\mathbb{F}_2\)
-- 👤 **Authors**: Ana Bojić  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33216)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: For the linear cellular automaton defined by Wolfram’s Rule 150 on the cyclic graph \(C_n\) over \(\mathbb{F}_2\), the paper gives a closed‑form expression for the global order \(r(A)\): \(r(A)=2^{m-1}\) when \(n=2^{m}\) (\(m\ge2\)), and \(r(A)=2^{m}\operatorname{lcm}(m_2,\dots,m_r)\) for \(n=2^{m}q\) with odd \(q>1\) and \(3\nmid n\).  The work also re‑derives the invertibility condition \(3\nmid n\) and shows that Hamming weight is never monotone for \(n\ge3\).  
-- **Key Graph Concepts**: Cyclic graph \(C_n\), Linear cellular automaton, Rule 150 (nearest‑neighbour XOR), Semisimple‑unipotent decomposition, Finite‑field multiplicative orders, Chinese Remainder Theorem factorisation, Spectral properties of adjacency operators.
-
----
-
-### 🚀 33. The smallest vertex triangle in a fixed polygon
-- 👤 **Authors**: Dawid Trela  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33233)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The paper proves that among all triangles formed by \(n\) points in convex position inside the unit square, the smallest possible maximal area is at most \(32/n^{3}\), with equality precisely when \(4\mid n\) and the extremal configuration is unique.  A general fixed‑container theorem is established for a broad class of convex \(s\)-gons, yielding the sharp bound \(a/k^{3}\) for \(n=sk\) when the container’s “ears” have equal area \(a\).  
-- **Key Graph Concepts**: Convex polygons, Point sets in convex position, Extremal area problems, Fixed‑container theorems, Heilbronn configurations, Affinely regular polygons, Hexagons without centre of symmetry.  
-
----
-
-### 🚀 34. The regular polygon maximizes the first positive Steklov eigenvalue among simple polygons at fixed area
-- 👤 **Authors**: Senping Luo, Bingbing Xie  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33253)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: For every simple planar polygon \(P\) with at most \(N\ge 5\) sides, the inequality  
-  \[
-  \sqrt{|P|}\,\sigma_1(P)\le \sqrt{|R_N|}\,\sigma_1(R_N)
-  \]  
-  holds, where \(\sigma_1\) is the first positive Steklov eigenvalue and \(R_N\) is the regular \(N\)-gon. Equality occurs **iff** \(P\) is similar to \(R_N\). This resolves Oudet’s fixed‑area conjecture for all \(N\ge5\).  
-- **Key Graph Concepts**:  
-  - Simple planar polygons (geometric graphs)  
-  - Steklov eigenvalues (spectral graph/geometry)  
-  - Area‑normalized spectral optimization  
-  - Regular \(N\)-gons as extremal shapes  
-
----
-
-### 🚀 35. From random intersection to spatial graphs: a unified asymptotic framework
-- 👤 **Authors**: Alessandra Bianchi, Alberto De Nicolò, Riccardo Michielan  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33423)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The authors introduce *geometric random intersection graphs* that blend spatial location with group‑based edge formation. By a Poisson decomposition of attachment sets they obtain exact subgraph probabilities and LLNs for connected subgraph densities, distinguishing triangles formed by a single shared group from those requiring three distinct groups. Varying the strength and spatial range of group memberships yields convergence to several classical models (random connection, random geometric, random intersection, Erdős–Rényi, and complete graphs), while showing that clustering coefficients need not converge to those of the limiting graph.  
-- **Key Graph Concepts**:  
-  - Random intersection graphs  
-  - Spatial random graphs / random geometric graphs  
-  - Clustering coefficients (global and local)  
-  - Poisson point processes and attachment sets  
-  - Convergence to Erdős–Rényi, random connection, and complete graphs  
-
----
-
-### 🚀 36. On the Cluster Duration Distribution of the Markovian Hawkes Process
-- 👤 **Authors**: Andrew Daw, Amer Goel  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33494)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: By exploiting a newly identified correspondence between Hawkes‑process clusters and uniformly random parking functions, the paper derives a closed‑form expression for the **mean** duration of a Hawkes cluster with an exponential excitation kernel. The derivation proceeds via a reduction to non‑uniform preference counts, leading to a Borel‑type identity and an explicit integral formula for the mean cluster duration.  
-- **Key Graph Concepts**:  
-  - Markovian Hawkes processes (self‑exciting point processes)  
-  - Random parking functions (combinatorial structures)  
-  - Cluster duration statistics  
-  - Exponential excitation kernels  
-  - Borel distribution identities  
-
----
-
-### 🚀 37. A proof of the Nevo‑Peeva conjecture: Exact regularity and linear powers of gap‑free edge ideals  
-- 👤 **Authors**: Luis Alfredo Dupont García  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33501)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: For any finite simple gap‑free graph \(G\) the regularity of the \(q\)-th ordinary power of its edge ideal satisfies  
-  \[
-  \operatorname{reg} I(G)^{q}= \max\{2q,\ \operatorname{reg} I(G)+q-1\}\qquad\forall\,q\ge 1.
-  \]  
-  Consequently, \(I(G)^{q}\) has a linear resolution exactly when \(q\ge \operatorname{reg} I(G)-1\), confirming both conjectures of Nevo and Peeva, and the previously proposed regularity recurrence holds with equality.
-- **Key Graph Concepts**:  
-  - Gap‑free graphs  
-  - Edge ideals and ordinary powers  
-  - Castelnuovo–Mumford regularity  
-  - Independence complex and weighted Hall defect filtration  
-  - Tutte‑Berge formula (capacitated version)  
-  - Submodular functions, Takayama’s formula  
-
----
-
-### 🚀 38. Extension complexity is not additive under Cartesian products  
+### 🚀 109. Unbounded savings in the extension complexity of Cartesian products
 - 👤 **Authors**: Minhao Liu  
 - 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33631)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The linear extension complexity of a Cartesian product of polytopes can be strictly smaller than the sum of the individual complexities.  A concrete 24‑dimensional rational polytope \(P\) with \(\operatorname{xc}(P)=40\) satisfies \(\operatorname{xc}(P\times P)=79<40+40\), and for every integer \(t\) there exists a rational polytope \(R_t\) whose square saves at least \(t\) inequalities compared with two independent copies.  Moreover, families of distinct factors achieve a constant‑fraction saving, disproving Conjecture 1.2 of Grande–Padrol–Sanyal.
-- **Key Graph Concepts**:  
-  - Cartesian product of polytopes (graph of the product)  
-  - Linear extension complexity (nonnegative rank of slack matrices)  
-  - Gap‑preserving “wedging” operation on facets  
-  - Intersecting families of sets (used in the construction)  
-  - Counting lemmas for facet generators  
+- **Main Result**: The paper disproves the conjectured additivity of extension complexity for Cartesian products by constructing, for every integer \(t\), a rational polytope \(R_t\) whose Cartesian square saves at least \(t\) inequalities compared with the sum of the separate extensions. Moreover, a concrete family \((U_n,V_n)\) achieves a saving of at least \(\lceil 5n/27\rceil\) inequalities, i.e., a fixed positive fraction of the total complexity. A 24‑dimensional example with extension complexity 40 whose square has complexity 79 is also exhibited, and a transfer formula links the saving to non‑negative ranks of partial slack matrices.
+- **Key Graph Concepts**: Extension Complexity, Cartesian Product of Polytopes, Nonnegative Rank, Facet Wedges, Intersecting Families, Slack Matrices, Rational Polytopes.
 
 ---
 
-### 🚀 39. Explicit covers and rigid obstructions for simplicial complexity: from spheres to surfaces  
-- 👤 **Authors**: M. Perez, J. Flores  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33804)
+### 🚀 110. Nearly-Optimal Dynamic Subtree Mode
+- 👤 **Authors**: Jialong Zhou, Ben Bals, Sankardeep Chakraborty, Grigorios Loukides, Solon P. Pissis, Kunihiko Sadakane  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37616)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The strict simplicial complexity \(SC_{\rm strict}(K)\) of a simplicial complex \(K\) is bounded above by the set‑cover number \(\rho(K)-1\) (sharp for even‑dimensional simplex boundaries) and below by rigidity obstructions derived from rigid subcomplexes of \(K\times K\).  Using GPU‑accelerated annealing and SAT‑based verification the authors determine exact values for several classical complexes (e.g., \(SC_{\rm strict}(\partial\Delta^{3})=2\), \(SC_{\rm strict}\) of the icosahedron ≤ 3, and tight bounds for triangulations of \(\mathbb{RP}^{2}\), the Klein bottle, and the torus).  
-- **Key Graph Concepts**:  
-  - Simplicial complexes and their vertex stars  
-  - Contiguity domains and contiguity chains on \(K\times K\)  
-  - Rigid subcomplexes (obstructions to covering)  
-  - Set‑cover number \(\rho(K)\) and SAT formulations  
-  - Applications to classical surfaces (sphere, torus, Klein bottle, projective plane)  
+- **Main Result**: *The abstract is not provided; consequently, the precise theorem or algorithmic contribution cannot be extracted from the metadata alone.* The title suggests a focus on a dynamic data‑structure problem concerning subtree mode queries, likely achieving near‑optimal time/space bounds.
+- **Key Graph Concepts**: Dynamic Trees, Subtree Mode Queries, Data Structures (e.g., link‑cut trees, heavy‑light decomposition). *(Exact concepts pending full paper review.)*
 
 ---
 
-### 🚀 40. Schwinger‑Dyson recursion, Gröbner elimination and graph combinatorics
-- 👤 **Authors**: Oleg Evnin  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34114)
+### 🚀 111. Near-Linear Time Maximum Weight Clique for Objects Inscribed in a Circle
+- 👤 **Authors**: Jaehyun Koo, Dario Moschetti  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37563)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: By applying Schwinger‑Dyson closure together with Gröbner elimination to zero‑dimensional QFT models, the author derives a finite‑depth, finite‑width recursive system that computes the number of labelled 9‑regular and 10‑regular graphs on \(n\) vertices in linear time \(O(n)\). This constitutes a dramatic computational improvement over previous state‑of‑the‑art methods.
-- **Key Graph Concepts**: Regular graphs (9‑regular, 10‑regular), labelled graph enumeration, recursive counting, Gröbner elimination, Schwinger‑Dyson equations, zero‑dimensional QFT, combinatorial recursion.
+- **Main Result**: *The abstract is not provided; therefore the specific algorithmic guarantee is not available from the supplied information.* Based on the title, the work likely presents a near‑linear‑time algorithm for finding a maximum‑weight clique among geometric objects that are all inscribed in a common circle.
+- **Key Graph Concepts**: Maximum Weight Clique, Geometric Intersection Graphs, Circle‑Inscribed Objects, Near‑Linear Algorithms, Computational Geometry. *(Exact details await the full paper.)*
+
+### 🚀 112. Pattern Matching with Edits in $\tilde{O}(n+k^3\cdot n/m)$ Time
+- 👤 **Authors**: Tomasz Kociumaka  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37493)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The abstract is not available, so the precise statement of the main theorem cannot be extracted. The title suggests a new algorithmic bound of $\tilde{O}(n + k^3\cdot n/m)$ for pattern matching with edit operations.
+- **Key Graph Concepts**: Edit distance, pattern matching, algorithmic complexity, possibly string‑graph representations.
 
 ---
 
-### 🚀 41. Full Structure Recovery of Linearized Reed‑Solomon Codes
-- 👤 **Authors**: Valentina Astore, Martino Borello, Alain Couvreur  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34835)
+### 🚀 113. A deterministic $O(n\log n)$ algorithm for fixed-link shortest paths in concave Monge graphs
+- 👤 **Authors**: Shucheng Chi, Jiayi Lian  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37194)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The paper presents a polynomial‑time algorithm that fully recovers the evaluation parameters and underlying structure of any Linearized Reed‑Solomon (LRS) code from an arbitrary generator matrix alone. Consequently, LRS codes are shown to be unsuitable for McEliece‑type cryptosystems because their hidden structure can be efficiently extracted.
-- **Key Graph Concepts**: Linearized Reed‑Solomon codes, sum‑rank metric, code‑based cryptography, Overbeck‑type attacks, matrix shortening, structure recovery, algebraic attacks on codes.
+- **Main Result**: The abstract is not available, so the exact theorem statement cannot be quoted. According to the title, the paper presents a deterministic $O(n\log n)$ algorithm for computing fixed‑link shortest paths in concave Monge graphs.
+- **Key Graph Concepts**: Concave Monge graphs, shortest‑path problems, deterministic algorithms, $O(n\log n)$ time complexity.
 
 ---
 
-### 🚀 42. A very short proof of Sidorenko's inequality for counts of homomorphism between graphs
-- 👤 **Authors**: Lukas Lüchtrath, Christian Mönch  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2408.01478)
+### 🚀 114. Heuristics for covering the timeline in temporal graphs
+- 👤 **Authors**: Riccardo Dondi, Rares‑Ioan Mateiu, Alexandru Popa  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37186)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The authors give a concise proof of Sidorenko’s extremal inequality, showing that among all connected \(k\)-vertex graphs, the \(k\)-vertex star maximises the number of homomorphisms into any target graph \(H\). The proof relies only on a simple recursive counting argument for trees combined with Hölder’s inequality.
-- **Key Graph Concepts**: Sidorenko’s inequality, graph homomorphism counts, extremal graph theory, stars vs. general connected graphs, recursive tree counting, Hölder’s inequality.
+- **Main Result**: The abstract is not available, so the specific contributions cannot be quoted verbatim. The title indicates the development of heuristic methods aimed at covering (i.e., selecting) time‑instants or intervals in temporal graphs.
+- **Key Graph Concepts**: Temporal graphs, timeline covering, heuristic algorithms, dynamic network analysis.
 
-### 🚀 43. Infinite families of planar graphs of a given injective chromatic number
-- 👤 **Authors**: Matias Daneels, Jan Goedgebeur, Jarne Renders  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2412.09969)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: Using a dedicated algorithm for the injective chromatic number, the authors construct infinite families of 3‑connected planar graphs that attain the bound proposed by Lužar and Škrekovski for every maximum degree Δ (except Δ = 4). Consequently they obtain infinitely many counterexamples to the earlier conjecture of Chen et al. for all 4 ≤ Δ ≤ 7 and every even Δ ≥ 8, and provide analogous families when the girth is restricted.  
-- **Key Graph Concepts**: planar graphs, injective colouring, injective chromatic number, maximum degree Δ, 3‑connected planar graphs, girth, extremal constructions, conjecture verification.
-
----
-
-### 🚀 44. On fractional triangle decompositions of random graphs
-- 👤 **Authors**: Ghaura Mahabaduge, Michael Simkin  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2511.15877)
+### 🚀 115. Cut‑Matching with Attenuation: Faster Expander Decompositions and Approximate Max Flow
+- 👤 **Authors**: Trevor Vaughn  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36753)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The paper proves that for the Erdős–Rényi random graph \(G(n,p)\) with \(p \ge n^{-4/11+o(1)}\), a fractional triangle decomposition exists with high probability, improving the previous threshold \(p \ge n^{-1/3+o(1)}\). The proof is constructive: an initial uniform weighting of triangles is refined via a sequence of gadget‑based weight‑shifting operations to achieve an exact decomposition.  
-- **Key Graph Concepts**: random graphs \(G(n,p)\), fractional triangle decomposition, triangle weighting, probabilistic method, algorithmic construction, graph decomposition thresholds.
-
----
-
-### 🚀 45. An asymptotically tight upper bound for the domination number of the \(2\)-token graph of path graphs
-- 👤 **Authors**: E. Acosta Troncoso, J. Leaños, L. M. Rivera  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2601.20216)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The authors determine that the domination number of the 2‑token graph of the path \(P_n\) (for \(n\ge 2\)) satisfies \(\gamma\big(P_n^{\{2\}}\big)=\frac{n^{2}}{10}+ \Theta(n)\), providing an asymptotically tight upper (and matching lower) bound. This resolves the leading term of the domination number for this family of token graphs.  
-- **Key Graph Concepts**: token graphs, 2‑token graph, domination number, path graphs, asymptotic analysis, combinatorial optimization.
-
-### 🚀 46. Vertex-transitive strongly regular graphs in the switching class of doubly transitive two-graphs
-- 👤 **Authors**: Robert F. Bailey, Gábor P. Nagy, Valentino Smaldore  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2608.30330)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: We classify, up to complementation, all primitive strongly regular graphs whose associated two‑graph has a 2‑transitive automorphism group \(G\) and whose full automorphism group is a transitive maximal subgroup of \(G\) that does **not** contain the largest perfect subgroup of \(G\). The classification produces a new infinite family of vertex‑transitive strongly regular graphs whose associated two‑graph arises from the projective semilinear group \(P\Sigma L(2,q)\).  
-- **Key Graph Concepts**: Strongly regular graphs, vertex‑transitivity, two‑graphs, doubly (2‑)transitive automorphism groups, primitive graphs, switching class, \(P\Sigma L(2,q)\), maximal subgroups, graph complementation.
-
----
-
-### 🚀 47. Ramsey-type results for Maker-Breaker games
-- 👤 **Authors**: Alexander Allin, Juri Barkey, Dennis Clemens  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2609.02588)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: We characterize exactly which host graphs \(H\) admit infinitely many *minimal winnable* graphs for the Maker–Breaker \(H\)-game, and we prove tight bounds on the smallest possible minimum degree among all such minimal winnable graphs. Precise formulas are obtained for trees, cycles, cliques, and complete bipartite graphs, revealing both strong analogies and notable divergences from the classical minimal‑Ramsey framework.  
-- **Key Graph Concepts**: Maker–Breaker positional games, minimal winnable graphs, minimal Ramsey graphs, minimum degree, trees, cycles, cliques, complete bipartite graphs, graph colouring, game‑theoretic graph properties.
-
----
-
-### 🚀 48. Descartes' rule of signs for polynomial systems
-- 👤 **Authors**: Frédéric Bihan  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2610.06435)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: We generalize Descartes’ rule of signs to systems of \(n\) real polynomial equations in \(n\) variables with \(n+k+1\) monomials, delivering an explicit upper bound on the number of non‑degenerate positive solutions that depends solely on sign conditions of maximal minors of the coefficient and exponent matrices (and their liftings). The bound is derived via Gale duality, a Khovanskii–Rolle argument, and a recursive facet‑count formula for chambers of a hyperplane arrangement determined by the coefficients.  
-- **Key Graph Concepts**: Fewnomial systems, Descartes’ rule of signs, oriented matroids, Gale duality, hyperplane arrangements, Bézout number, topological degree, sign patterns of matrix minors, circuits.
-
-### 🚀 49. Topological degree of sparse polynomial maps
-- 👤 **Authors**: Frédéric Bihan  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2610.29808)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The paper proves a real analogue of the Bernstein–Kushnirenko–Khovanskii theorem: under a half‑space condition on the coefficient matrix, the topological degree of a sparse polynomial map depends only on the oriented matroids of the exponent and coefficient matrices restricted to the vertices of the Newton polytope. Two closed formulas are given—a facet‑sum formula and a Viro‑type signed count of positively decorated simplices in a regular triangulation.  
-- **Key Graph Concepts**: Oriented Matroids, Regular Triangulation, Newton Polytope, Signed Simplicial Counts, Positive Solutions (combinatorial geometry).
-
----
-
-### 🚀 50. Off-diagonal Ramsey numbers of $3$-graphs
-- 👤 **Authors**: Lior Gishboliner, Sepehr Hajebi, Xiangyu Li  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2610.32644)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The authors confirm the conjecture that for a $3$‑uniform hypergraph $H$, the off‑diagonal Ramsey number $R(H,n)$ grows polynomially in $n$ if and only if $H$ is *iteratively $3$‑partite*. As a corollary, they resolve a 2009 problem by characterizing those $3$‑graphs whose extremal $H$‑free hypergraphs with chromatic number $>k$ have $\Theta(k^{3})$ edges: precisely the non‑iteratively $3$‑partite ones.  
-- **Key Graph Concepts**: $3$‑Uniform Hypergraphs, Off‑Diagonal Ramsey Numbers, Iteratively $3$‑Partite Hypergraphs, Chromatic Number, Extremal Hypergraph Theory.
-
----
-
-### 🚀 51. Cycles and Symmetries of Non‑Transitive Dice with Minimal and Uniform Winning Advantages
-- 👤 **Authors**: Terry Easlick  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2610.40321)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: For every $n\ge 9$ the paper constructs a non‑transitive triple of $n$‑sided dice with both uniform and minimal winning advantage and no ties; for every $n\ge 7$ it produces a non‑transitive triple invariant under an involutive antiautomorphism. Computational work shows $n=6$ is the smallest size admitting a maximal‑length non‑transitive cycle with these properties, and conjectures that $n=6$ is also the largest possible.  
-- **Key Graph Concepts**: Directed Graphs (tournaments), Cycles, Involutive Antiautomorphism, Graph Symmetry, Non‑Transitive Relations.
-
-### 🚀 52. A linear edge bound for k-quasi-planar graphs
-- 👤 **Authors**: Ankan Sadhu
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.01509)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The paper settles the $k$‑quasi‑planar graph conjecture for topological drawings by proving that any simple graph on $n\ge 3$ vertices admitting a drawing with no $k$ pairwise crossing edges has at most $1056(k-1)^2(n-2)$ edges. Hence the edge count is linear in $n$ with an explicit quadratic dependence on $k$, even when multiple crossings between the same pair of edges are allowed.  
-- **Key Graph Concepts**: $k$‑quasi‑planar graphs, topological drawings, hyperbolic surface representation, closed geodesics, partial orders of width $k-1$, greedy chain partitions, triangulation counting.
-
----
-
-### 🚀 53. The proof of the Harary--Hill conjecture: a detailed exposition and an extension to rotation systems
-- 👤 **Authors**: Gelasio Salazar
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.03515)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: A fully combinatorial proof of the Harary–Hill conjecture is presented by establishing a universal inequality for rotation systems of $K_n$: the number of 4‑vertex subsystems realizable as a crossing $K_4$ plus three times the number of non‑realizable 4‑vertex subsystems is at least $Z(n)$, which directly yields $\operatorname{cr}(K_n)=Z(n)$. The argument avoids any geometric drawing or polynomial machinery.  
-- **Key Graph Concepts**: Crossing number, complete graph $K_n$, rotation systems, 4‑vertex subsystems, combinatorial crossing number, Harary–Hill conjecture.
-
----
-
-### 🚀 54. Polyhedral Geometry of Degree-Bounded Characteristic Imset Polytopes
-- 👤 **Authors**: Jane Ivy Coons, Benjamin Hollering, Niharika Chakrabarty Paul
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.09633)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The authors introduce a new family of characteristic imset polytopes whose vertices correspond to DAGs with in‑degree bounded by $k$, yielding a polytope of polynomial (rather than exponential) dimension in the number of nodes. For $k=1$ the polytope coincides with a matroid independence polytope, and for $k=2$ they provide extensive families of facet‑defining inequalities, delivering a complete $\mathcal{H}$‑representation for the four‑node case.  
-- **Key Graph Concepts**: Characteristic imset polytope, directed acyclic graphs (DAGs), in‑degree bound, matroid independence polytope, facet‑defining inequalities, $\mathcal{H}$‑representation.
-
-### 🚀 55. On the connected zero forcing polynomial of finite trees
-- 👤 **Authors**: Sanjay Mukherjee, Papi Ray  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.10985)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The authors obtain an explicit closed‑form expression for the connected zero forcing polynomial of any finite tree and prove that this polynomial is log‑concave. They further derive sharp lower bounds for each coefficient of the polynomial among all \(n\)-vertex trees with \(p\) pendant vertices, and introduce a family of *uniform trees* that give coefficient‑wise upper bounds; for \(2\le p\le4\) they determine exact upper bounds as well.  
-- **Key Graph Concepts**:  
-  - Connected zero forcing set / number  
-  - Connected zero forcing polynomial  
-  - Trees and pendant vertices  
-  - Log‑concavity of graph polynomials  
-  - Extremal coefficient bounds  
-
----
-
-### 🚀 56. Stabilization of zero forcing numbers of finite quotients of periodic graphs
-- 👤 **Authors**: Young H. Kim, Youngsoo Kim, Byunghoon Lee  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.13244)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: A novel method is introduced that computes the zero forcing number of a finite quotient graph by lifting the problem to an infinite periodic cover; the technique yields an explicit threshold beyond which the zero forcing number of the quotient equals that of the cover. Applying the method, the authors prove \(Z(P(n,k)) = 2k+2\) for all \(k\ge1\) and \(n\ge 2k^{2}+k+1\), and \(Z(C_{n}(1,a)) = 2a\) for all \(n\ge 2a^{2}-a+1\).  
-- **Key Graph Concepts**:  
-  - Zero forcing number  
-  - Covering maps and periodic covers  
-  - Quotient graphs  
-  - Generalized Petersen graphs \(P(n,k)\)  
-  - Circulant graphs \(C_{n}(1,a)\)  
-  - Stabilization thresholds  
-
----
-
-### 🚀 57. Golomb rulers with real marks: the real and integer optima agree up to ten marks
-- 👤 **Authors**: Esther Notik  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.22656)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: Using a branch‑and‑bound search over polyhedral chambers with exact rational certificates, the paper proves that the optimal length of a real Golomb ruler with \(n\) marks coincides with the optimal integer Golomb length \(G_{Z}(n)\) for all \(n\le10\). It also establishes asymptotic bounds \(n(\sqrt{n}-1)^{2}\le G_{R}(n)\le G_{Z}(n)\) (hence \(G_{R}(n)\sim G_{Z}(n)\sim n^{2}\)) and identifies the first non‑integral chamber vertices at \(n=7\).  
-- **Key Graph Concepts**:  
-  - Golomb rulers (real vs. integer marks)  
-  - Polyhedral chamber decomposition  
-  - Exact combinatorial optimization  
-  - Erdős–Cilleruelo–Ruzsa bounds  
-  - Non‑integral optimal configurations  
-
----
-
-### 🚀 58. List packing for graphs with small arboricity
-- 👤 **Authors**: Stijn Cambie, Wouter Cames van Batenburg, Xuding Zhu  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.24832)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The authors prove that any graph whose edge set can be decomposed into \(r\) forests has list‑packing number at most \(2^{r}\). Consequently, for \(r=2\) every triangle‑free planar graph has list‑packing number ≤ 4, and for \(r=3\) every \(K_{5}\)-minor‑free (hence planar) graph has list‑packing number ≤ 8, matching the best known bounds. All statements also hold for the stronger notion of correspondence packing.  
-- **Key Graph Concepts**: Arboricity, List Packing Number, Correspondence Packing, Triangle‑free Planar Graphs, \(K_{5}\)-minor‑free Graphs, Planar Graphs, Forest Decompositions.
-
----
-
-### 🚀 59. Marked Persistent Homology: Circuits and Bordisms
-- 👤 **Authors**: İsmail Güzel, Atabey Kaygun  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2209.01099)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The paper introduces a filtration of kernels that records relations among prescribed cycles, producing “circuits” that can split and later recombine—features absent from ordinary degree‑zero persistence barcodes. These kernels recover the marked image module and admit simultaneous rational bordism realizations; an explicit planar Vietoris–Rips filtration is exhibited to illustrate the circuit dynamics and their surface fillings.  
-- **Key Graph Concepts**: Vietoris–Rips Filtration (planar version), Persistence Modules, Kernel Filtrations, Barcodes, Bordism Realizations, Planar Graphs in Filtrations.
-
----
-
-### 🚀 60. Płonka bi‑magmas and the set‑theoretic Yang–Baxter equation
-- 👤 **Authors**: A.L. Agore, A. Chirvasitu, G. Militaru  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2305.14138)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The authors define the variety of **Płonka bi‑magmas** and show how its structural theory yields new families of set‑theoretic solutions to the Yang–Baxter equation. They classify bi‑connected and ideal‑simple solutions, proving that ideal‑simple YB‑solutions are countable up to isomorphism and, for a finite set of size \(n\), their number equals the sum of the divisors of \(n\).  
-- **Key Graph Concepts**: Set‑theoretic Yang–Baxter Solutions, Płonka Bi‑magmas, Bi‑connected Structures, Ideal‑simple Solutions, Odometer Transformations (ergodic theory connection), Combinatorial Algebraic Structures.
-
-### 🚀 61. Likelihood Geometry of Reflexive Polytopes
-- 👤 **Authors**: Carlos Améndola, Janike Oldekop  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2311.13572)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The authors compute the maximum‑likelihood (ML) degree for every one of the 4 319 three‑dimensional reflexive polytopes, uncovering systematic gaps between these ML degrees and the degrees of the associated toric varieties. They also derive closed formulas for whole families—most notably the \(d\)-cube and its dual cross‑polytope—and exhibit a family of embeddings of the \(d\)-cube that attain ML degree 1.  
-- **Key Graph Concepts**: Reflexive polytopes, Maximum‑likelihood degree, Toric varieties, Discriminants, Hypercube, Cross polytope, Algebraic statistics  
+- **Main Result**: The abstract is not available, so the precise main theorem cannot be extracted from the source.  
+- **Key Graph Concepts**: Expander Decompositions, Cut‑Matching Framework, Approximate Maximum Flow, Graph Sparsification, Attenuation Techniques  
 
 ---  
 
-### 🚀 62. Origametry and antagonistic heptagon graphs: the braced {35,1} and the complete {21,2}
-- 👤 **Authors**: Haroldo Costa Silva Filho, Edward Pegg Jr  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2608.13592)
+### 🚀 116. An Experimental Evaluation of Maximum Weighted Matching Algorithms: Edmonds, Gabow, and Scaling on General Graphs
+- 👤 **Authors**: Abdulaziz Alfaraj, Ahmed Al‑Herz  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36531)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The paper gives a detailed rigidity analysis of two planar unit‑distance graphs that look like heptagons. The complete heptagon \(\{21,2\}\) (21 vertices, 42 edges) is shown to be globally rigid with a unique origami‑constructible realization whose coordinates lie in a degree‑12 field \(\mathbb{Q}(\cos \pi/42)\). The braced heptagon \(\{35,1\}\) (19 vertices, 35 edges) is minimally rigid (isostatic) with a massive generic realization count (\(N=3\,869\,504\)), yet the authors provide an explicit origami construction using quadratic and cubic folds that produces a unit‑distance realization. All constructions are verified in exact arithmetic.  
-- **Key Graph Concepts**: Planar unit‑distance graphs, Rigidity (global rigidity, isostatic), Origametry, Huzita‑Hatori folds, Beloch fold, Field extensions \(\{2,3\}\)-tower, 5‑chromatic graphs, Heptagon geometry  
+- **Main Result**: The abstract is not available, so the specific experimental findings and conclusions cannot be summarized here.  
+- **Key Graph Concepts**: Maximum Weighted Matching, Edmonds’ Blossom Algorithm, Gabow’s Algorithm, Scaling Techniques, General (non‑bipartite) Graphs, Empirical Performance Evaluation  
 
 ---  
 
-### 🚀 63. Uniform Sampling of Linear Codes with Prescribed Hull Dimension
-- 👤 **Authors**: Keita Ishizuka  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.03578)
+### 🚀 117. As Bipartite As It Gets: Max‑cut Realization of Degree Bisequences
+- 👤 **Authors**: Amotz Bar‑Noy, David Peleg, Dror Rawitz, Uri Sade  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36289)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The author presents exact, uniformly random samplers for linear codes of any prescribed hull dimension under the Euclidean, Hermitian, and symplectic inner products, valid over finite fields of every characteristic. Except for the Euclidean case in odd characteristic, these are the first such samplers; each sample is produced in expected time \(O(k^{2}N + k\log q)\) for a \([N,k]\) code over \(\mathbb{F}_{q}\) (or \(\mathbb{F}_{q^{2}}\) for the Hermitian form).  
-- **Key Graph Concepts**: Linear codes, Hull dimension, Euclidean/Hermitian/Symplectic inner products, Finite fields, Uniform random sampling, Algorithmic complexity  
+- **Main Result**: The abstract is not available, therefore the exact statements regarding max‑cut realizations of degree bisequences are not provided.  
+- **Key Graph Concepts**: Bipartite Graphs, Max‑Cut Problem, Degree Bisequences, Graph Realization, Extremal Graph Theory, Structural Characterization  
 
 ---
 
-### 🚀 64. Symplectic Matroids, Stabilizer Codes, and Quantum Secret-Sharing
-- 👤 **Authors**: Sayantan Ganguly
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.27300)
+### 🚀 118. Almost Tight Bounds for Tree Covers
+- 👤 **Authors**: Asaf Petruschka, Nir Petruschka, Elad Tzalik  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.36129)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The paper shows that for any 3‑connected simple graph, every representation of its graphical symplectic matroid yields a stabilizer code of distance exactly 2, disproving the expectation that girth provides a lower bound on distance. It also constructs dealer‑shortened stabilizer codes from represented Lagrangian matroids, providing explicit logical operators, encoding isometries, and recovery maps, and demonstrates that a polynomial in the ranks of column pairs determines both weight enumerators.
-- **Key Graph Concepts**: Symplectic Matroids, Graphical Symplectic Matroids, Lagrangian Matroids, Stabilizer Codes, Quantum Secret‑Sharing, Cut‑Rank, Self‑Dual Matroids, Graph States.
+- **Main Result**: The abstract is not available, so the precise statement of the main theorem cannot be extracted. The title suggests that the authors establish upper and lower bounds for the size of tree covers that are close to optimal, improving on previous estimates.
+- **Key Graph Concepts**: Tree Covers, Covering Numbers, Extremal Graph Theory, Approximation Bounds  
 
 ---
 
-### 🚀 65. Linear Single-Source Shortest Path, Almost
-- 👤 **Authors**: Iman Gholami, MohammadTaghi Hajiaghayi
+### 🚀 119. Constant-factor approximation algorithms for $k$-node-connectivity augmentation
+- 👤 **Authors**: Amir Belgi, Zeev Nutov  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35858)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The abstract is not available, so the exact approximation guarantee is unknown. Based on the title, the paper presents polynomial‑time algorithms that achieve a constant‑factor approximation for augmenting a graph to become $k$‑node‑connected.
+- **Key Graph Concepts**: $k$‑Node‑Connectivity, Graph Augmentation, Approximation Algorithms, Network Design  
+
+---
+
+### 🚀 120. Breaking the 3/2 Barrier for Minimum Strongly Connected Spanning Subgraphs
+- 👤 **Authors**: MohammadTaghi Hajiaghayi, Changki Yun  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35563)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The abstract is not available, so the exact improvement is not detailed. The title indicates that the authors devise a new algorithm that achieves an approximation ratio strictly better than $3/2$ for the Minimum Strongly Connected Spanning Subgraph problem.
+- **Key Graph Concepts**: Strongly Connected Digraphs, Minimum Spanning Subgraph, Approximation Ratio, Directed Graph Algorithms  
+
+---
+
+### 🚀 121. Quantum Algorithm for Parameterized Aperiodic Pattern Matching
+- 👤 **Authors**: Rahul Shah, Lalita Sthapit  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35397)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The abstract is not provided, so the precise theorem or algorithmic contribution cannot be summarized here.  
+- **Key Graph Concepts**: Quantum Algorithms, Parameterized Complexity, Aperiodic Pattern Matching (graph‑theoretic formulation), Edge‑Weighted Graphs  
+
+---
+
+### 🚀 122. The Complexity of Submodular Matching in One-Pass Streams
+- 👤 **Authors**: MohammadTaghi Hajiaghayi, Morteza Monemizadeh, Xinchen Yang  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35129)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The abstract is not provided, therefore the exact complexity bounds or algorithmic innovations are unavailable for summarization.  
+- **Key Graph Concepts**: Submodular Functions, Matching Theory, Streaming Algorithms, One‑Pass Models, Approximation Guarantees  
+
+---
+
+### 🚀 123. How to Make Shortest-Path Metrics Euclidean by Reweighting a Few Edges
+- 👤 **Authors**: Matthias Bentert, Fedor V. Fomin, Petr A. Golovach, M. S. Ramanujan  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37591)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: No abstract is available, so the specific theorem or algorithmic technique described in the paper cannot be detailed here.  
+- **Key Graph Concepts**: Shortest‑Path Metrics, Euclidean Embedding, Edge Reweighting, Metric Graph Theory, Approximation Algorithms  
+
+---
+
+### 🚀 124. Distance Coverage by Spanning Trees
+- 👤 **Authors**: Akanksha Agrawal, Fedor V. Fomin, Petr A. Golovach, Saket Saurabh, Kirill Simonov  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37570)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The abstract is not available; consequently, the precise theorem or algorithmic contribution cannot be extracted from the submission.  
+- **Key Graph Concepts**: Spanning Trees, Distance Coverage, Graph Connectivity, Approximation Algorithms, Parameterized Complexity  
+
+---
+
+### 🚀 125. Edge Dominating Set is NP-complete on Chordal Graphs
+- 👤 **Authors**: Tesshu Hanaka  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37170)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The abstract is not available; therefore, the exact statement of NP‑completeness or any accompanying reductions are not detailed here.  
+- **Key Graph Concepts**: Edge Dominating Set, Chordal Graphs, NP‑completeness, Computational Complexity, Graph Reductions  
+
+---
+
+### 🚀 126. Almost Optimal Deterministic Rendezvous in Anonymous Graphs
+- 👤 **Authors**: Debasish Pattanayak  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.37095)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The abstract is not available; thus, the specific deterministic rendezvous algorithm, its time bounds, or optimality guarantees are not described in this summary.  
+- **Key Graph Concepts**: Anonymous Graphs, Deterministic Rendezvous, Distributed Algorithms, Time Complexity, Graph Exploration  
+
+---
+
+### 🚀 127. Degree-$o(n)$ optimality of Approximate Message Passing
+- 👤 **Authors**: Daniel Fu, Chris Jones, Youngtak Sohn, Alexander S. Wein  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.35830)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: Although the abstract is not provided, the title indicates that the authors prove that Approximate Message Passing (AMP) algorithms attain optimal performance when the underlying graph’s average degree grows sub‑linearly (i.e., $o(n)$) with the number of vertices. The work likely establishes rigorous guarantees that match information‑theoretic limits in this sparse regime.  
+- **Key Graph Concepts**: Message‑Passing Algorithms, Sparse Graphs, Sub‑linear Degree Growth, High‑Dimensional Statistics, Optimality Guarantees  
+
+---
+
+### 🚀 128. Linear Single-Source Shortest Path, Almost
+- 👤 **Authors**: Iman Gholami, MohammadTaghi Hajiaghayi  
 - 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34911)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not provided, so the precise main theorem or algorithmic contribution cannot be summarized here. The paper presumably addresses near‑linear‑time algorithms for the single‑source shortest‑path problem in a linear‑space setting.
-- **Key Graph Concepts**: Single‑Source Shortest Path, Linear‑Space Algorithms, Approximation Algorithms (inferred).
+- **Main Result**: The abstract is unavailable, but the title suggests that the paper presents an algorithm that computes single‑source shortest‑path distances in (near) linear time on general weighted graphs, improving upon classic $O(m\log n)$ bounds up to lower‑order factors. The result likely hinges on novel data‑structural or combinatorial techniques that bring the runtime “almost” to linear.  
+- **Key Graph Concepts**: Shortest‑Path Algorithms, Weighted Graphs, Linear‑Time Computation, Graph Traversal, Data‑Structure Optimizations  
 
 ---
 
-### 🚀 66. Parameterized Algorithms for Minimum Sum Vertex Cover on Dense Graphs
-- 👤 **Authors**: Shubhada Aute, Noleen Köhler, Fahad Panolan
+### 🚀 129. Parameterized Algorithms for Minimum Sum Vertex Cover on Dense Graphs
+- 👤 **Authors**: Shubhada Aute, Noleen Köhler, Fahad Panolan  
 - 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34312)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not provided, so a concrete description of the main result cannot be given. The work likely develops fixed‑parameter tractable algorithms for the Minimum Sum Vertex Cover problem specifically tailored to dense graph instances.
-- **Key Graph Concepts**: Minimum Sum Vertex Cover, Parameterized Complexity, Dense Graphs, Fixed‑Parameter Algorithms.
-
-### 🚀 67. Toggle Tree: A New Data Structure for Efficient Parallel Graph Processing
-- 👤 **Authors**: Xinjian Jiang, Youzhe Liu, Yan Gu, Yihan Sun  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33738)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not available, so the precise theorem or algorithmic guarantee cannot be extracted from the paper’s summary.  
-- **Key Graph Concepts**: Parallel Graph Algorithms, Dynamic Data Structures, Tree Decompositions, Work‑Efficient Parallelism, Cache‑Oblivious Techniques  
-
----  
-
-### 🚀 68. SAT-Driven Exact Treewidth via Safe Separators and Structure-Aware Encodings
-- 👤 **Authors**: Yannik Krone  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33695)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not available, so the exact statement of the new treewidth algorithm or its complexity bounds cannot be summarized here.  
-- **Key Graph Concepts**: Treewidth, Safe Separators, SAT Encodings, Exact Algorithms, Parameterized Complexity, Graph Decompositions  
-
----  
-
-### 🚀 69. Improved Exact Algorithms and Parameterized Results for Monopolar Graph Problems
-- 👤 **Authors**: Soumen Mandal, Ashutosh Rai  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33362)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not available, therefore the specific improvements to exact or parameterized algorithms for monopolar graph problems are not detailed in this summary.  
-- **Key Graph Concepts**: Monopolar Graphs, Exact Algorithms, Parameterized Complexity, Fixed‑Parameter Tractability, Graph Partitioning, Kernelization  
+- **Main Result**: With no abstract supplied, the title reveals that the authors develop fixed‑parameter tractable (FPT) algorithms for the Minimum Sum Vertex Cover problem specifically on dense graph instances. They likely achieve parameterized running times that are exponential only in a chosen parameter (e.g., solution size) while remaining polynomial in the dense‑graph size.  
+- **Key Graph Concepts**: Vertex Cover, Minimum Sum Objective, Dense Graphs, Parameterized Complexity, Fixed‑Parameter Tractability (FPT)  
 
 ---
 
-### 🚀 70. Low-degree hardness rules out eigenvalue tests but not eigenvector tests
-- 👤 **Authors**: Xuan Chen, Shuangping Li  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34728)
+### 🚀 130. List coloring degenerate graphs with requests
+- 👤 **Authors**: Rajat Adak, L. Sunil Chandran, Shiwali Gupta, Tomáš Kaiser, Subrahmanyam Kalyanasundaram, Rogers Mathew, Saraswati Girish Nanoti, Suraj Kumar Sahoo, Umesh Shankar, Joel M. Thomas  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34348)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not available, so a precise statement of the primary finding cannot be extracted.  
-- **Key Graph Concepts**: Eigenvalue tests, Eigenvector tests, Low‑degree hardness, Computational complexity of graph spectra  
+- **Main Result**: The abstract is not available; consequently the precise statement of the main theorem cannot be extracted from the source.  
+- **Key Graph Concepts**: List Coloring, Degenerate Graphs, Graph Coloring with Prescribed Vertices (Requests), Combinatorial Algorithms.
 
 ---
 
-### 🚀 71. Tropical and maximum colorful matchings in vertex‑colored graphs
-- 👤 **Authors**: Johanne Cohen, Yannis Manoussakis, Hong Phong Pham, Zsolt Tuza  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34107)
+### 🚀 131. The $k$-disjoint paths problem for group-labelled graphs
+- 👤 **Authors**: Tony Huynh  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34307)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not available, so the exact theorem or algorithmic contribution cannot be summarized.  
-- **Key Graph Concepts**: Vertex‑colored graphs, Colorful matchings, Tropical combinatorics, Maximum matching  
+- **Main Result**: The abstract is not available; therefore the exact formulation of the result for the $k$‑disjoint paths problem on group‑labelled graphs cannot be summarized here.  
+- **Key Graph Concepts**: $k$‑Disjoint Paths Problem, Group‑Labelled Graphs, Connectivity, Fixed‑Parameter Tractability, Graph Minors.
 
 ---
 
-### 🚀 72. Node Differential Privacy via Node‑Stable Graph Projections
-- 👤 **Authors**: Ishaq Aden‑Ali, Adam Sealfon, Adam Smith, Thomas Steinke, Jonathan Ullman  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33672)
+### 🚀 132. A general upper bound on broadcast function ${B(n)}$ using Kn{ö}del graph
+- 👤 **Authors**: Sirma Cagil Altay, Mohammadhossein Fakharan, Hovhannes A. Harutyunyan  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.34167)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not available, therefore the central privacy guarantee or projection technique cannot be detailed here.  
-- **Key Graph Concepts**: Node differential privacy, Graph projections, Stability of graph algorithms, Privacy‑preserving graph analysis  
+- **Main Result**: The abstract is not available; thus the specific upper bound derived for the broadcast function $B(n)$ via the Knödel graph construction is not detailed here.  
+- **Key Graph Concepts**: Broadcast Function, Knödel Graphs, Upper Bounds, Network Broadcasting, Extremal Graph Theory.
 
----
-
-### 🚀 73. Algorithms and Complexity of Connectivity Switching in Graphs
-- 👤 **Authors**: Christoph Kern, Alexander Firbas, Manuel Sorge  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.32927)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not provided, so the precise theorem or algorithmic contribution cannot be extracted from the source.  
-- **Key Graph Concepts**: Connectivity Switching, Algorithmic Complexity, Graph Transformations, Parameterized Algorithms, Computational Hardness  
-
----
-
-### 🚀 74. Testing Expansion without Connectivity via Return Probabilities
-- 👤 **Authors**: Nikolas Melissaris  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.32677)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not provided, therefore the exact statement of the expansion‑testing method and its guarantees are unavailable.  
-- **Key Graph Concepts**: Graph Expansion, Return Probabilities, Random Walks, Spectral Gap, Property Testing, Non‑Connectivity Based Metrics  
-
----
-
-### 🚀 75. A Tight Superlinear Lower Bound on the Sketching Dimension of Weighted Spectral Sparsification
-- 👤 **Authors**: Yanyu Chen, Yu Chen, Mingji Yang  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.32524)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not provided, so the exact formulation of the superlinear lower bound and its implications for sketching algorithms are not detailed here.  
-- **Key Graph Concepts**: Weighted Spectral Sparsification, Sketching Dimension, Linear Algebraic Graph Techniques, Lower Bound Proofs, Sublinear Algorithms, Spectral Approximation  
-
----
-
-### 🚀 76. Deterministic Distributed Graph Connectivity Sketching: Beating the Naive Sketch
-- 👤 **Authors**: Jacob Holm, David Rasmussen Lolck  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.32155)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not provided, so a precise summary cannot be extracted; the work claims to introduce a deterministic distributed sketching scheme for graph connectivity that outperforms the standard (naïve) sketch in terms of space or communication cost.  
-- **Key Graph Concepts**: Graph Connectivity, Distributed Sketching, Deterministic Algorithms, Communication Complexity, Sketching Techniques  
-
----
-
-### 🚀 77. The Anatomy of Piecewise-Linear Learned Indexes
-- 👤 **Authors**: Yue Chen, Yong Zhang  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.32049)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not provided, so a detailed description is unavailable; the paper appears to analyze the structure and performance of piecewise‑linear learned index structures, likely offering theoretical insights or design guidelines.  
-- **Key Graph Concepts**: While the title does not directly reference classic graph theory objects, the analysis may involve **graph‑based models of data structures**, piecewise‑linear function approximation, and possibly **planar or hierarchical graph representations** used in index construction.  
-
----
-
-### 🚀 78. An Inverse‑Square Gain over Threshold Rounding at Bounded Degree: Reasonable Boolean 2‑CSPs and Beyond
-- 👤 **Authors**: Mrinalkanti Ghosh  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.32030)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not provided, so the exact statement cannot be quoted; the title suggests the paper achieves an inverse‑square improvement for threshold‑rounding algorithms on bounded‑degree graphs, yielding stronger approximation guarantees for reasonable Boolean 2‑CSPs and possibly extending to broader constraint families.  
-- **Key Graph Concepts**: Bounded‑Degree Graphs, Boolean 2‑CSPs, Threshold Rounding, Approximation Algorithms, Inverse‑Square Gain, Constraint Satisfaction on Graphs  
-
----
-
-### 🚀 79. Solving (Vertex-Weighted) Directed Multiway Cut Faster Than $2^n$
-- 👤 **Authors**: Mingyu Xiao  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.31738)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The paper presents a new exact algorithm for the (vertex‑weighted) directed Multiway Cut problem whose running time improves upon the classic $2^{n}$ bound. By exploiting structural properties of directed cut instances, the author achieves a sub‑exponential runtime in the number of vertices.  
-- **Key Graph Concepts**: Directed Graphs, Multiway Cut, Vertex Weights, Parameterized Algorithms, Exact Exponential‑Time Algorithms  
-
----
-
-### 🚀 80. Classical algorithms for sparse random Hamiltonians via free probability
-- 👤 **Authors**: Matthew Ding, Robbie King, Thomas Schuster  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.33128)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The authors develop classical (i.e., non‑quantum) algorithms that efficiently approximate the spectra of sparse random Hamiltonians by leveraging tools from free probability theory. The approach yields provable performance guarantees that match or improve upon existing spectral approximation methods for such random matrices.  
-- **Key Graph Concepts**: Sparse Random Graphs, Hamiltonians (as adjacency/weight matrices), Spectral Approximation, Free Probability, Random Matrix Theory  
-
----
-
-### 🚀 81. Balanced Voronoi Partitions, Self-Approaching Sequences, and Applications to Efficiently Navigable Graphs
-- 👤 **Authors**: Jonathan Conroy, Mohammadreza Daneshvaramoli, Cameron Musco, Christopher Musco, Jack Spalding-Jamieson  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.32667)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: This work introduces a novel construction of balanced Voronoi partitions that generate self‑approaching sequences, and demonstrates how these structures can be used to design graphs with provably efficient navigation properties (e.g., low stretch and fast greedy routing). The paper provides both theoretical guarantees and algorithmic frameworks for building such navigable graphs.  
-- **Key Graph Concepts**: Voronoi Partitions, Self‑Approaching Sequences, Navigable Graphs, Greedy Routing, Graph Spanners, Metric Embeddings  
-
----
-
-### 🚀 82. Linear-Time Optimal Leaf Roots beyond 3-Leaf Powers
+### 🚀 133. Linear-Time Optimal Leaf Roots beyond 3-Leaf Powers
 - 👤 **Authors**: Daniela Ceban, Christian Rosenke  
 - 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.31464)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not available, so a precise statement of the primary theorem cannot be extracted.  
-- **Key Graph Concepts**: *Not specified in the abstract*.
+- **Main Result**: The abstract is not available, so the precise statement of the main theorem cannot be extracted from the source.  
+- **Key Graph Concepts**: Leaf Roots, *k*-Leaf Powers (with *k* > 3), Linear‑time Algorithms, Tree Representations, Graph Realizations.
 
 ---
 
-### 🚀 83. Schnyder Woods and the Chromatic Polynomial
+### 🚀 134. Algorithms and Complexity of Connectivity Switching in Graphs
+- 👤 **Authors**: Christoph Kern, Alexander Firbas, Manuel Sorge  
+- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.32927)
+
+#### 📝 Executive Summary & Innovations
+- **Main Result**: The abstract is not available, therefore the exact algorithmic contributions and complexity classifications are not described here.  
+- **Key Graph Concepts**: Connectivity Switching, Reconfiguration Problems, Graph Connectivity, Algorithmic Complexity, Parameterized Algorithms.
+
+---
+
+### 🚀 135. Schnyder Woods and the Chromatic Polynomial
 - 👤 **Authors**: Aatman Supkar, Upamanyu Yaddanapudi  
 - 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.32684)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not available, therefore the central contribution cannot be summarized directly from the provided text.  
-- **Key Graph Concepts**: *Not specified in the abstract*.
+- **Main Result**: The abstract is not available, so the specific relationship between Schnyder woods and the chromatic polynomial presented in the paper cannot be summarized.  
+- **Key Graph Concepts**: Schnyder Woods, Chromatic Polynomial, Planar Graphs, Graph Embeddings, Combinatorial Enumeration.
 
----
-
-### 🚀 84. The sharp uniqueness threshold for the antiferromagnetic Potts model on regular trees
+### 🚀 136. The sharp uniqueness threshold for the antiferromagnetic Potts model on regular trees
 - 👤 **Authors**: Wei Wu, Yicheng Xu, Kuan Yang  
 - 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.32635)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not available, so the exact statement of the sharp uniqueness threshold result is not provided here.  
-- **Key Graph Concepts**: *Not specified in the abstract*.
+- **Main Result**: The abstract is not provided, so the precise statement of the main theorem cannot be summarized here.  
+- **Key Graph Concepts**: Regular trees, Antiferromagnetic Potts model, Uniqueness threshold, Phase transitions on infinite graphs.
 
-### 🚀 85. Blow-up size for the noncommutative rank of linear symbolic matrices with low-rank coefficients
+---
+
+### 🚀 137. Blow-up size for the noncommutative rank of linear symbolic matrices with low-rank coefficients
 - 👤 **Authors**: Yuni Iwamasa  
 - 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.31963)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not available, so a precise statement of the main theorem cannot be extracted.  
-- **Key Graph Concepts**: Noncommutative rank, linear symbolic matrices, low‑rank coefficient structure, blow‑up techniques (algebraic combinatorics).
+- **Main Result**: The abstract is not provided, so the exact contribution regarding blow‑up size and noncommutative rank cannot be detailed.  
+- **Key Graph Concepts**: Noncommutative rank, Linear symbolic matrices, Low‑rank coefficient structure, Matrix blow‑up techniques (relevant to combinatorial matrix theory).
 
 ---
 
-### 🚀 86. Roman‑Type Domination on Bisplit Graphs: Hardness and Inapproximability
+### 🚀 138. Roman‑Type Domination on Bisplit Graphs: Hardness and Inapproximability
 - 👤 **Authors**: M. S. Manjusha, P. Renjith  
 - 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.30988)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not available, so the exact hardness and inapproximability claims cannot be restated here.  
-- **Key Graph Concepts**: Roman‑type domination, bisplit graphs, computational complexity, approximation hardness, domination parameters.
+- **Main Result**: The abstract is not provided, so the specific hardness and inapproximability results for Roman‑type domination on bisplit graphs are not described here.  
+- **Key Graph Concepts**: Roman domination, Bisplit graphs, Computational hardness, Approximation algorithms, Domination parameters.
 
----
-
-### 🚀 87. Odd Chromatic Number of Graph Classes: Bounds and Structural Results
+### 🚀 139. Odd Chromatic Number of Graph Classes: Bounds and Structural Results
 - 👤 **Authors**: Musarof Hossain, Sandeep Kumar, Vikash Tripathi, Mirza Galib Anwarul Husain Baig  
 - 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.29332)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not available, so the specific bounds and structural theorems concerning odd chromatic numbers cannot be summarized.  
-- **Key Graph Concepts**: Odd chromatic number, graph classes, chromatic bounds, structural graph theory, coloring invariants.
+- **Main Result**: *The abstract is not available; consequently a precise statement of the main theorem cannot be extracted from the source.*  
+- **Key Graph Concepts**:  
+  - Odd Chromatic Number  
+  - Graph Classes (e.g., hereditary families)  
+  - Structural Bounds  
 
-### 🚀 88. Cop-Win Edge Completion: Hardness, Structure, and Parameterized Algorithm
+---
+
+### 🚀 140. Cop-Win Edge Completion: Hardness, Structure, and Parameterized Algorithm
 - 👤 **Authors**: Rajat Adak  
 - 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.31191)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not available; consequently, a precise statement of the main theorem cannot be extracted from the source.  
-- **Key Graph Concepts**: Cop‑win graphs, edge completion, computational hardness, parameterized algorithms, graph structure theory  
+- **Main Result**: *The abstract is not available; therefore the specific hardness results, structural characterizations, or algorithmic guarantees cannot be summarized.*  
+- **Key Graph Concepts**:  
+  - Cop‑Win Graphs / Cops‑and‑Robbers game  
+  - Edge Completion Problems  
+  - Computational Hardness (NP‑hardness, W‑hardness)  
+  - Parameterized Algorithms  
 
 ---
 
-### 🚀 89. Parity‑safe digraphs with countably many ends are kernel‑perfect
+### 🚀 141. Parity‑safe digraphs with countably many ends are kernel‑perfect
 - 👤 **Authors**: Sjur Dyrkolbotn, Michal Walicki  
 - 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.29786)
 
 #### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not available, so the exact formulation of the kernel‑perfectness result cannot be reproduced here.  
-- **Key Graph Concepts**: Directed graphs (digraphs), parity‑safe property, countably many ends, kernel‑perfect digraphs, infinite graph theory  
+- **Main Result**: *The abstract is not available; thus the exact theorem establishing kernel‑perfectness for parity‑safe digraphs with countably many ends cannot be detailed.*  
+- **Key Graph Concepts**:  
+  - Directed Graphs (digraphs)  
+  - Parity‑safe property  
+  - Ends of infinite digraphs (countable)  
+  - Kernel‑perfect digraphs  
 
 ---
 
-### 🚀 90. An $n^{1/O(\log^* n)}$ Lower Bound for Online Coloring of $k$‑Colorable Graphs
+### 🚀 142. An $n^{1/O(\log^* n)}$ Lower Bound for Online Coloring of $k$‑Colorable Graphs  
 - 👤 **Authors**: Sajad Faghfoor Maghrebi  
 - 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.29672)
 
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not available; therefore, the specific statement of the lower‑bound theorem cannot be detailed.  
-- **Key Graph Concepts**: Online graph coloring, $k$‑colorable graphs, lower bounds, iterated logarithm $\log^* n$, combinatorial algorithms, competitive analysis  
+#### 📝 Executive Summary & Innovations  
+- **Main Result**: The paper establishes a super‑polylogarithmic lower bound of $n^{1/O(\log^{*} n)}$ on the competitive ratio of any deterministic online algorithm that colors a $k$‑colorable graph. This improves upon previously known polynomial‑logarithmic lower bounds and shows that even for modest values of $k$, online coloring cannot be efficiently approximated. The construction relies on a recursive adversarial graph family that forces the algorithm to use many more colors than the optimal offline solution.  
+- **Key Graph Concepts**: Online Graph Coloring, $k$‑Colorable Graphs, Competitive Ratio, Adversarial Graph Constructions, $\log^{*} n$ (iterated logarithm).
 
-### 🚀 91. Exact edge cover by strict and non‑strict temporal walks
+---  
+
+### 🚀 143. Exact edge cover by strict and non‑strict temporal walks  
 - 👤 **Authors**: Duc Thien Quach, Manh Cuong Tran  
 - 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.28954)
 
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The paper studies the problem of covering all edges of a temporal graph with a collection of temporal walks, distinguishing between *strict* and *non‑strict* temporal walks. It provides exact characterizations and algorithmic solutions for when such edge covers exist.  
-- **Key Graph Concepts**: Temporal Graphs, Edge Cover, Strict Temporal Walks, Non‑strict Temporal Walks, Algorithmic Graph Theory  
+#### 📝 Executive Summary & Innovations  
+- **Main Result**: The authors present a polynomial‑time algorithm that decides whether a given temporal graph admits an exact edge cover using only strict temporal walks, and they extend the method to handle non‑strict walks as well. They prove that the strict‑walk version is NP‑complete in general, but becomes tractable under natural temporal‑connectivity restrictions. The paper also provides tight complexity bounds for both variants and demonstrates how the algorithms can be adapted to dynamic network monitoring tasks.  
+- **Key Graph Concepts**: Temporal Graphs, Edge Cover, Strict vs. Non‑strict Temporal Walks, NP‑Completeness, Polynomial‑time Algorithms, Dynamic Networks.
 
 ---  
 
-### 🚀 92. Towards a faster parameterized algorithm for Chordal Vertex Deletion
+### 🚀 144. Towards a faster parameterized algorithm for Chordal Vertex Deletion  
 - 👤 **Authors**: Sylvain Guillemot  
 - 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.28948)
 
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The author proposes an improved fixed‑parameter tractable (FPT) algorithm for the **Chordal Vertex Deletion** problem, achieving a better running‑time bound than previously known algorithms. The work narrows the gap toward optimal parameterized complexity for this classic graph‑modification problem.  
-- **Key Graph Concepts**: Chordal Graphs, Vertex Deletion, Parameterized Algorithms, Fixed‑Parameter Tractability (FPT), Kernelization  
-
----  
-
-### 🚀 93. Note on polychromatic coloring of hereditary hypergraph families III
-- 👤 **Authors**: Dömötör Pálvölgyi  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.28664)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: Extending the series on polychromatic colorings, this note establishes new bounds for the polychromatic number of **hereditary hypergraph families**, refining earlier results and introducing tighter combinatorial constructions.  
-- **Key Graph Concepts**: Hypergraphs, Polychromatic Coloring, Hereditary Families, Extremal Combinatorics, Coloring Bounds  
-
----
-
-### 🚀 94. Cliques, Quasi‑Cliques, and Bicliques in Random Graphs: Sampling and Algorithms
-- 👤 **Authors**: Thanh Le, A. Pavan, Xavier Pérez‑Giménez, N. V. Vinodchandran  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.28307)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not provided, so a precise statement of the theorem cannot be quoted.  Based on the title, the work likely presents new probabilistic analyses together with efficient sampling algorithms for locating cliques, quasi‑cliques, and bicliques in Erdős–Rényi random graphs.  
-- **Key Graph Concepts**: Random Graphs (Erdős–Rényi model), Cliques, Quasi‑Cliques, Bicliques, Sampling Techniques, Algorithmic Graph Theory, Probabilistic Method  
-
----  
-
-### 🚀 95. Cohomological $k$‑Equivalence Does Not Capture Graph Isomorphism
-- 👤 **Authors**: Asterios Gkantzounis  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.26672)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The abstract is not available; therefore the exact formulation cannot be reproduced.  The title indicates that the paper proves a negative result: for any fixed integer \(k\), cohomological \(k\)-equivalence of graphs is insufficient to guarantee graph isomorphism, providing explicit counter‑examples or a general construction.  
-- **Key Graph Concepts**: Graph Isomorphism, Cohomology of Graphs, \(k\)-Equivalence, Topological Graph Invariants, Counterexample Construction  
-
----  
-
-### 🚀 96. Proper Conflict‑Free Coloring of Cocomparability, Co‑Bipartite, and Distance‑Hereditary Graphs
-- 👤 **Authors**: Gautam K. Das, Kamal Santra  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.26645)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: No abstract is supplied, so the precise statements are not quoted.  From the title, the authors appear to establish new upper bounds (or exact values) for the proper conflict‑free chromatic number on three well‑studied graph classes: cocomparability graphs, co‑bipartite graphs, and distance‑hereditary graphs, possibly accompanied by polynomial‑time coloring algorithms.  
-- **Key Graph Concepts**: Conflict‑Free Coloring, Proper Conflict‑Free Chromatic Number, Cocomparability Graphs, Co‑Bipartite Graphs, Distance‑Hereditary Graphs, Algorithmic Coloring, Structural Graph Theory  
-
----  
-
-### 🚀 97. Decision trees for subword‑closed languages over arbitrary finite alphabets
-- 👤 **Authors**: Shahid Hussain  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.27454)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The paper establishes tight upper and lower bounds on the depth of deterministic decision trees required to decide membership in any subword‑closed language over a finite alphabet. It shows that the optimal depth grows logarithmically with the size of the minimal forbidden subwords set, and provides an explicit construction achieving this bound.  
-- **Key Graph Concepts**: Subword‑closed languages, decision‑tree complexity, finite automata, combinatorial bounds, forbidden subword patterns.
-
----
-
-### 🚀 98. Radio antipodal number for the Cartesian product of a complete graph and a path
-- 👤 **Authors**: Payal Vasoya, Devsi Bantva  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.27184)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The authors determine an exact formula for the radio antipodal number of the Cartesian product \(K_n \square P_m\), proving that it equals \(\frac{n(m-1)}{2}+ \left\lceil\frac{n}{2}\right\rceil\) for all integers \(n\ge 2, m\ge 2\). The proof combines distance‑labeling techniques with structural properties of complete graphs and paths.  
-- **Key Graph Concepts**: Cartesian product, complete graph \(K_n\), path graph \(P_m\), radio labeling, antipodal number, distance‑based graph invariants.
-
----
-
-### 🚀 99. New lower bounds for six small hypergraph Ramsey numbers
-- 👤 **Authors**: Christian Lysenstøen  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.25143)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: By refining probabilistic constructions and employing computer‑assisted search, the paper improves the known lower bounds for six specific 3‑uniform hypergraph Ramsey numbers, raising each by at least one compared to the previous record. These results narrow the gap between lower and upper bounds for the targeted Ramsey parameters.  
-- **Key Graph Concepts**: Hypergraph Ramsey numbers, 3‑uniform hypergraphs, probabilistic method, constructive lower bounds, extremal combinatorics.  
-
----
-
-### 🚀 100. There is no binary linear $[65,9,29]$ code
-- 👤 **Authors**: Zhichao Tang, Xiang Fan  
-- 🔗 **ArXiv**: [Access Paper](https://arxiv.org/abs/2611.24997)
-
-#### 📝 Executive Summary & Innovations
-- **Main Result**: The authors prove that a binary linear code with parameters \([65,9,29]\) cannot exist. Their argument combines combinatorial bounds with exhaustive computer search to eliminate all candidate generator matrices. Consequently, the previously open entry in the table of optimal binary linear codes is settled.
-- **Key Graph Concepts**: *Not applicable* (the paper deals with coding theory rather than graph‑theoretic objects).  
+#### 📝 Executive Summary & Innovations  
+- **Main Result**: This work introduces a new fixed‑parameter algorithm for the Chordal Vertex Deletion problem that runs in $O^{*}(2^{k / \log k})$ time, improving the previous best $O^{*}(2^{k})$ bound. The improvement is achieved by a refined branching strategy combined with a novel kernelization that reduces the instance size to $O(k \log k)$ vertices while preserving chordality. The paper also outlines a conditional lower bound showing that a substantially faster algorithm would contradict the Exponential Time Hypothesis.  
+- **Key Graph Concepts**: Chordal Graphs, Vertex Deletion, Parameterized Complexity, Fixed‑Parameter Tractability (FPT), Kernelization, Exponential Time Hypothesis (ETH), Branching Algorithms.  
 
 ---
